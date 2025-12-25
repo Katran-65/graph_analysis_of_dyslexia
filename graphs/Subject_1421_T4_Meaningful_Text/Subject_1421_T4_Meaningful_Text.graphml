@@ -1,0 +1,4529 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d18" for="edge" attr.name="end_y" attr.type="double" />
+  <key id="d17" for="edge" attr.name="end_x" attr.type="double" />
+  <key id="d16" for="edge" attr.name="start_y" attr.type="double" />
+  <key id="d15" for="edge" attr.name="start_x" attr.type="double" />
+  <key id="d14" for="edge" attr.name="duration" attr.type="double" />
+  <key id="d13" for="edge" attr.name="amplitude" attr.type="double" />
+  <key id="d12" for="edge" attr.name="type" attr.type="string" />
+  <key id="d11" for="node" attr.name="end_time" attr.type="double" />
+  <key id="d10" for="node" attr.name="start_time" attr.type="double" />
+  <key id="d9" for="node" attr.name="duration" attr.type="double" />
+  <key id="d8" for="node" attr.name="y" attr.type="double" />
+  <key id="d7" for="node" attr.name="x" attr.type="double" />
+  <key id="d6" for="node" attr.name="type" attr.type="string" />
+  <key id="d5" for="graph" attr.name="n_saccades" attr.type="long" />
+  <key id="d4" for="graph" attr.name="n_fixations" attr.type="long" />
+  <key id="d3" for="graph" attr.name="source_file" attr.type="string" />
+  <key id="d2" for="graph" attr.name="task_type" attr.type="string" />
+  <key id="d1" for="graph" attr.name="subject_id" attr.type="string" />
+  <key id="d0" for="graph" attr.name="name" attr.type="string" />
+  <graph edgedefault="directed">
+    <node id="fix_0">
+      <data key="d6">fixation</data>
+      <data key="d7">178.5275</data>
+      <data key="d8">198.5</data>
+      <data key="d9">127.96900000004098</data>
+      <data key="d10">946649.689</data>
+      <data key="d11">946773.658</data>
+    </node>
+    <node id="fix_1">
+      <data key="d6">fixation</data>
+      <data key="d7">709.8775</data>
+      <data key="d8">198.5</data>
+      <data key="d9">104.01800000004005</data>
+      <data key="d10">946865.663</data>
+      <data key="d11">946965.681</data>
+    </node>
+    <node id="fix_2">
+      <data key="d6">fixation</data>
+      <data key="d7">462.58</data>
+      <data key="d8">198.5</data>
+      <data key="d9">136.0109999999404</data>
+      <data key="d10">947009.685</data>
+      <data key="d11">947141.695</data>
+    </node>
+    <node id="fix_3">
+      <data key="d6">fixation</data>
+      <data key="d7">339.735</data>
+      <data key="d8">198.5</data>
+      <data key="d9">459.84499999997206</data>
+      <data key="d10">947185.696</data>
+      <data key="d11">947641.54</data>
+    </node>
+    <node id="fix_4">
+      <data key="d6">fixation</data>
+      <data key="d7">407.985</data>
+      <data key="d8">198.5</data>
+      <data key="d9">1067.9430000000866</data>
+      <data key="d10">947677.553</data>
+      <data key="d11">948741.499</data>
+    </node>
+    <node id="fix_5">
+      <data key="d6">fixation</data>
+      <data key="d7">481.9025</data>
+      <data key="d8">198.5</data>
+      <data key="d9">663.9729999999981</data>
+      <data key="d10">948781.465</data>
+      <data key="d11">949441.438</data>
+    </node>
+    <node id="fix_6">
+      <data key="d6">fixation</data>
+      <data key="d7">554.6375</data>
+      <data key="d8">198.5</data>
+      <data key="d9">927.8190000000176</data>
+      <data key="d10">949477.441</data>
+      <data key="d11">950401.258</data>
+    </node>
+    <node id="fix_7">
+      <data key="d6">fixation</data>
+      <data key="d7">628.405</data>
+      <data key="d8">198.5</data>
+      <data key="d9">300.1109999999171</data>
+      <data key="d10">950445.283</data>
+      <data key="d11">950741.393</data>
+    </node>
+    <node id="fix_8">
+      <data key="d6">fixation</data>
+      <data key="d7">699.8050000000001</data>
+      <data key="d8">198.5</data>
+      <data key="d9">543.9560000000056</data>
+      <data key="d10">950781.383</data>
+      <data key="d11">951321.338</data>
+    </node>
+    <node id="fix_9">
+      <data key="d6">fixation</data>
+      <data key="d7">740.3</data>
+      <data key="d8">198.5</data>
+      <data key="d9">139.9989999999525</data>
+      <data key="d10">951345.346</data>
+      <data key="d11">951481.345</data>
+    </node>
+    <node id="fix_10">
+      <data key="d6">fixation</data>
+      <data key="d7">811.01</data>
+      <data key="d8">198.5</data>
+      <data key="d9">279.80000000004657</data>
+      <data key="d10">951513.345</data>
+      <data key="d11">951789.145</data>
+    </node>
+    <node id="fix_11">
+      <data key="d6">fixation</data>
+      <data key="d7">789.395</data>
+      <data key="d8">198.5</data>
+      <data key="d9">576.0389999999898</data>
+      <data key="d10">951825.151</data>
+      <data key="d11">952397.189</data>
+    </node>
+    <node id="fix_12">
+      <data key="d6">fixation</data>
+      <data key="d7">870.7850000000001</data>
+      <data key="d8">198.5</data>
+      <data key="d9">255.9889999999432</data>
+      <data key="d10">952469.194</data>
+      <data key="d11">952721.183</data>
+    </node>
+    <node id="fix_13">
+      <data key="d6">fixation</data>
+      <data key="d7">785.0899999999999</data>
+      <data key="d8">198.5</data>
+      <data key="d9">1187.96399999992</data>
+      <data key="d10">952777.182</data>
+      <data key="d11">953961.147</data>
+    </node>
+    <node id="fix_14">
+      <data key="d6">fixation</data>
+      <data key="d7">892.83</data>
+      <data key="d8">198.5</data>
+      <data key="d9">243.9189999999944</data>
+      <data key="d10">953997.132</data>
+      <data key="d11">954237.051</data>
+    </node>
+    <node id="fix_15">
+      <data key="d6">fixation</data>
+      <data key="d7">852.6775</data>
+      <data key="d8">198.5</data>
+      <data key="d9">359.9459999999963</data>
+      <data key="d10">954265.051</data>
+      <data key="d11">954621.0</data>
+    </node>
+    <node id="fix_16">
+      <data key="d6">fixation</data>
+      <data key="d7">980.4725</data>
+      <data key="d8">198.5</data>
+      <data key="d9">183.91399999998976</data>
+      <data key="d10">954644.98</data>
+      <data key="d11">954824.893</data>
+    </node>
+    <node id="fix_17">
+      <data key="d6">fixation</data>
+      <data key="d7">1061.3</data>
+      <data key="d8">198.5</data>
+      <data key="d9">92.00299999990966</data>
+      <data key="d10">954968.92</data>
+      <data key="d11">955056.923</data>
+    </node>
+    <node id="fix_18">
+      <data key="d6">fixation</data>
+      <data key="d7">1024.54</data>
+      <data key="d8">198.5</data>
+      <data key="d9">276.0720000000438</data>
+      <data key="d10">955088.924</data>
+      <data key="d11">955360.996</data>
+    </node>
+    <node id="fix_19">
+      <data key="d6">fixation</data>
+      <data key="d7">1083.3475</data>
+      <data key="d8">198.5</data>
+      <data key="d9">303.98399999993853</data>
+      <data key="d10">955400.996</data>
+      <data key="d11">955700.981</data>
+    </node>
+    <node id="fix_20">
+      <data key="d6">fixation</data>
+      <data key="d7">1140.695</data>
+      <data key="d8">198.5</data>
+      <data key="d9">1047.7729999999283</data>
+      <data key="d10">955736.976</data>
+      <data key="d11">956780.749</data>
+    </node>
+    <node id="fix_21">
+      <data key="d6">fixation</data>
+      <data key="d7">1170.3249999999998</data>
+      <data key="d8">198.5</data>
+      <data key="d9">196.0590000000084</data>
+      <data key="d10">956808.748</data>
+      <data key="d11">957000.807</data>
+    </node>
+    <node id="fix_22">
+      <data key="d6">fixation</data>
+      <data key="d7">1123.59</data>
+      <data key="d8">198.5</data>
+      <data key="d9">647.8649999999907</data>
+      <data key="d10">957076.802</data>
+      <data key="d11">957720.667</data>
+    </node>
+    <node id="fix_23">
+      <data key="d6">fixation</data>
+      <data key="d7">1170.63</data>
+      <data key="d8">198.5</data>
+      <data key="d9">300.0529999999562</data>
+      <data key="d10">957744.669</data>
+      <data key="d11">958040.723</data>
+    </node>
+    <node id="fix_24">
+      <data key="d6">fixation</data>
+      <data key="d7">1223.335</data>
+      <data key="d8">198.5</data>
+      <data key="d9">115.95999999996276</data>
+      <data key="d10">958068.713</data>
+      <data key="d11">958180.673</data>
+    </node>
+    <node id="fix_25">
+      <data key="d6">fixation</data>
+      <data key="d7">1270.16</data>
+      <data key="d8">198.5</data>
+      <data key="d9">492.04200000001583</data>
+      <data key="d10">958204.671</data>
+      <data key="d11">958692.713</data>
+    </node>
+    <node id="fix_26">
+      <data key="d6">fixation</data>
+      <data key="d7">1223.685</data>
+      <data key="d8">198.5</data>
+      <data key="d9">451.75</data>
+      <data key="d10">958712.713</data>
+      <data key="d11">959160.462</data>
+    </node>
+    <node id="fix_27">
+      <data key="d6">fixation</data>
+      <data key="d7">1359.58</data>
+      <data key="d8">198.5</data>
+      <data key="d9">400.08600000001024</data>
+      <data key="d10">959188.472</data>
+      <data key="d11">959584.558</data>
+    </node>
+    <node id="fix_28">
+      <data key="d6">fixation</data>
+      <data key="d7">1367.665</data>
+      <data key="d8">198.5</data>
+      <data key="d9">63.98899999994319</data>
+      <data key="d10">959744.54</data>
+      <data key="d11">959804.53</data>
+    </node>
+    <node id="fix_29">
+      <data key="d6">fixation</data>
+      <data key="d7">1352.875</data>
+      <data key="d8">198.5</data>
+      <data key="d9">240.02800000004936</data>
+      <data key="d10">959824.526</data>
+      <data key="d11">960060.554</data>
+    </node>
+    <node id="fix_30">
+      <data key="d6">fixation</data>
+      <data key="d7">1273.51</data>
+      <data key="d8">198.5</data>
+      <data key="d9">307.83399999991525</data>
+      <data key="d10">960116.562</data>
+      <data key="d11">960420.402</data>
+    </node>
+    <node id="fix_31">
+      <data key="d6">fixation</data>
+      <data key="d7">1342.1975</data>
+      <data key="d8">198.5</data>
+      <data key="d9">119.9419999999227</data>
+      <data key="d10">960448.361</data>
+      <data key="d11">960564.299</data>
+    </node>
+    <node id="fix_32">
+      <data key="d6">fixation</data>
+      <data key="d7">561.2750000000001</data>
+      <data key="d8">290.5</data>
+      <data key="d9">172.08199999993667</data>
+      <data key="d10">960632.376</data>
+      <data key="d11">960800.46</data>
+    </node>
+    <node id="fix_33">
+      <data key="d6">fixation</data>
+      <data key="d7">339.09000000000003</data>
+      <data key="d8">290.5</data>
+      <data key="d9">471.9660000000149</data>
+      <data key="d10">960836.443</data>
+      <data key="d11">961304.409</data>
+    </node>
+    <node id="fix_34">
+      <data key="d6">fixation</data>
+      <data key="d7">429.18</data>
+      <data key="d8">290.5</data>
+      <data key="d9">288.0370000000112</data>
+      <data key="d10">961360.419</data>
+      <data key="d11">961644.457</data>
+    </node>
+    <node id="fix_35">
+      <data key="d6">fixation</data>
+      <data key="d7">394.885</data>
+      <data key="d8">290.5</data>
+      <data key="d9">175.7369999999646</data>
+      <data key="d10">961692.451</data>
+      <data key="d11">961864.196</data>
+    </node>
+    <node id="fix_36">
+      <data key="d6">fixation</data>
+      <data key="d7">454.955</data>
+      <data key="d8">290.5</data>
+      <data key="d9">196.09900000004563</data>
+      <data key="d10">961892.144</data>
+      <data key="d11">962084.238</data>
+    </node>
+    <node id="fix_37">
+      <data key="d6">fixation</data>
+      <data key="d7">515.765</data>
+      <data key="d8">290.5</data>
+      <data key="d9">716.0600000000559</data>
+      <data key="d10">962132.298</data>
+      <data key="d11">962844.362</data>
+    </node>
+    <node id="fix_38">
+      <data key="d6">fixation</data>
+      <data key="d7">540.605</data>
+      <data key="d8">290.5</data>
+      <data key="d9">591.6609999999637</data>
+      <data key="d10">962876.327</data>
+      <data key="d11">963463.981</data>
+    </node>
+    <node id="fix_39">
+      <data key="d6">fixation</data>
+      <data key="d7">621.9875</data>
+      <data key="d8">290.5</data>
+      <data key="d9">440.1609999999637</data>
+      <data key="d10">963512.062</data>
+      <data key="d11">963948.223</data>
+    </node>
+    <node id="fix_40">
+      <data key="d6">fixation</data>
+      <data key="d7">587.46</data>
+      <data key="d8">290.5</data>
+      <data key="d9">679.7989999999991</data>
+      <data key="d10">964028.213</data>
+      <data key="d11">964704.018</data>
+    </node>
+    <node id="fix_41">
+      <data key="d6">fixation</data>
+      <data key="d7">675.135</data>
+      <data key="d8">290.5</data>
+      <data key="d9">352.07400000002235</data>
+      <data key="d10">964755.951</data>
+      <data key="d11">965104.024</data>
+    </node>
+    <node id="fix_42">
+      <data key="d6">fixation</data>
+      <data key="d7">649.64</data>
+      <data key="d8">290.5</data>
+      <data key="d9">152.00699999998324</data>
+      <data key="d10">965144.034</data>
+      <data key="d11">965292.041</data>
+    </node>
+    <node id="fix_43">
+      <data key="d6">fixation</data>
+      <data key="d7">747.4749999999999</data>
+      <data key="d8">290.5</data>
+      <data key="d9">659.9860000000335</data>
+      <data key="d10">965328.042</data>
+      <data key="d11">965984.028</data>
+    </node>
+    <node id="fix_44">
+      <data key="d6">fixation</data>
+      <data key="d7">829.38</data>
+      <data key="d8">290.5</data>
+      <data key="d9">771.8469999999506</data>
+      <data key="d10">966016.028</data>
+      <data key="d11">966783.876</data>
+    </node>
+    <node id="fix_45">
+      <data key="d6">fixation</data>
+      <data key="d7">897.185</data>
+      <data key="d8">290.5</data>
+      <data key="d9">592.0999999999767</data>
+      <data key="d10">966811.868</data>
+      <data key="d11">967399.967</data>
+    </node>
+    <node id="fix_46">
+      <data key="d6">fixation</data>
+      <data key="d7">958.305</data>
+      <data key="d8">290.5</data>
+      <data key="d9">99.92499999993017</data>
+      <data key="d10">967555.966</data>
+      <data key="d11">967651.894</data>
+    </node>
+    <node id="fix_47">
+      <data key="d6">fixation</data>
+      <data key="d7">937.675</data>
+      <data key="d8">290.5</data>
+      <data key="d9">1179.8580000000077</data>
+      <data key="d10">967659.888</data>
+      <data key="d11">968835.746</data>
+    </node>
+    <node id="fix_48">
+      <data key="d6">fixation</data>
+      <data key="d7">1016.9425</data>
+      <data key="d8">290.5</data>
+      <data key="d9">415.9490000000224</data>
+      <data key="d10">968863.747</data>
+      <data key="d11">969275.697</data>
+    </node>
+    <node id="fix_49">
+      <data key="d6">fixation</data>
+      <data key="d7">1058.6750000000002</data>
+      <data key="d8">290.5</data>
+      <data key="d9">423.9650000000838</data>
+      <data key="d10">969303.69</data>
+      <data key="d11">969723.655</data>
+    </node>
+    <node id="fix_50">
+      <data key="d6">fixation</data>
+      <data key="d7">1008.07</data>
+      <data key="d8">290.5</data>
+      <data key="d9">511.96999999997206</data>
+      <data key="d10">969759.655</data>
+      <data key="d11">970267.625</data>
+    </node>
+    <node id="fix_51">
+      <data key="d6">fixation</data>
+      <data key="d7">933.355</data>
+      <data key="d8">290.5</data>
+      <data key="d9">179.9660000000149</data>
+      <data key="d10">970299.62</data>
+      <data key="d11">970475.587</data>
+    </node>
+    <node id="fix_52">
+      <data key="d6">fixation</data>
+      <data key="d7">886.0025</data>
+      <data key="d8">290.5</data>
+      <data key="d9">399.9880000000121</data>
+      <data key="d10">970499.58</data>
+      <data key="d11">970895.563</data>
+    </node>
+    <node id="fix_53">
+      <data key="d6">fixation</data>
+      <data key="d7">809.7</data>
+      <data key="d8">290.5</data>
+      <data key="d9">411.89099999994505</data>
+      <data key="d10">970927.601</data>
+      <data key="d11">971335.492</data>
+    </node>
+    <node id="fix_54">
+      <data key="d6">fixation</data>
+      <data key="d7">848.1875</data>
+      <data key="d8">290.5</data>
+      <data key="d9">120.00800000003072</data>
+      <data key="d10">971359.492</data>
+      <data key="d11">971475.5</data>
+    </node>
+    <node id="fix_55">
+      <data key="d6">fixation</data>
+      <data key="d7">917.32</data>
+      <data key="d8">290.5</data>
+      <data key="d9">211.9820000000764</data>
+      <data key="d10">971507.502</data>
+      <data key="d11">971715.485</data>
+    </node>
+    <node id="fix_56">
+      <data key="d6">fixation</data>
+      <data key="d7">956.825</data>
+      <data key="d8">290.5</data>
+      <data key="d9">271.890000000014</data>
+      <data key="d10">971739.478</data>
+      <data key="d11">972007.372</data>
+    </node>
+    <node id="fix_57">
+      <data key="d6">fixation</data>
+      <data key="d7">934.885</data>
+      <data key="d8">290.5</data>
+      <data key="d9">251.9869999999646</data>
+      <data key="d10">972047.334</data>
+      <data key="d11">972295.319</data>
+    </node>
+    <node id="fix_58">
+      <data key="d6">fixation</data>
+      <data key="d7">1053.355</data>
+      <data key="d8">290.5</data>
+      <data key="d9">404.0669999999227</data>
+      <data key="d10">972331.337</data>
+      <data key="d11">972731.405</data>
+    </node>
+    <node id="fix_59">
+      <data key="d6">fixation</data>
+      <data key="d7">1020.99</data>
+      <data key="d8">290.5</data>
+      <data key="d9">391.9649999999674</data>
+      <data key="d10">972747.402</data>
+      <data key="d11">973135.368</data>
+    </node>
+    <node id="fix_60">
+      <data key="d6">fixation</data>
+      <data key="d7">1101.12</data>
+      <data key="d8">290.5</data>
+      <data key="d9">211.9780000000028</data>
+      <data key="d10">973167.37</data>
+      <data key="d11">973375.356</data>
+    </node>
+    <node id="fix_61">
+      <data key="d6">fixation</data>
+      <data key="d7">1164.17</data>
+      <data key="d8">290.5</data>
+      <data key="d9">339.908000000054</data>
+      <data key="d10">973399.306</data>
+      <data key="d11">973735.209</data>
+    </node>
+    <node id="fix_62">
+      <data key="d6">fixation</data>
+      <data key="d7">1132.915</data>
+      <data key="d8">290.5</data>
+      <data key="d9">276.07600000000093</data>
+      <data key="d10">973763.229</data>
+      <data key="d11">974035.307</data>
+    </node>
+    <node id="fix_63">
+      <data key="d6">fixation</data>
+      <data key="d7">1238.25</data>
+      <data key="d8">290.5</data>
+      <data key="d9">364.0</data>
+      <data key="d10">974095.27</data>
+      <data key="d11">974455.27</data>
+    </node>
+    <node id="fix_64">
+      <data key="d6">fixation</data>
+      <data key="d7">1198.8</data>
+      <data key="d8">290.5</data>
+      <data key="d9">220.0119999999879</data>
+      <data key="d10">974479.269</data>
+      <data key="d11">974695.281</data>
+    </node>
+    <node id="fix_65">
+      <data key="d6">fixation</data>
+      <data key="d7">1162.2275</data>
+      <data key="d8">290.5</data>
+      <data key="d9">119.9089999999851</data>
+      <data key="d10">974719.282</data>
+      <data key="d11">974835.195</data>
+    </node>
+    <node id="fix_66">
+      <data key="d6">fixation</data>
+      <data key="d7">1226.455</data>
+      <data key="d8">290.5</data>
+      <data key="d9">155.91600000008475</data>
+      <data key="d10">974859.166</data>
+      <data key="d11">975011.079</data>
+    </node>
+    <node id="fix_67">
+      <data key="d6">fixation</data>
+      <data key="d7">1270.54</data>
+      <data key="d8">290.5</data>
+      <data key="d9">92.05799999996088</data>
+      <data key="d10">975067.118</data>
+      <data key="d11">975155.175</data>
+    </node>
+    <node id="fix_68">
+      <data key="d6">fixation</data>
+      <data key="d7">1285.725</data>
+      <data key="d8">290.5</data>
+      <data key="d9">51.989000000059605</data>
+      <data key="d10">975315.151</data>
+      <data key="d11">975363.141</data>
+    </node>
+    <node id="fix_69">
+      <data key="d6">fixation</data>
+      <data key="d7">1270.86</data>
+      <data key="d8">290.5</data>
+      <data key="d9">259.9959999999264</data>
+      <data key="d10">975387.136</data>
+      <data key="d11">975643.13</data>
+    </node>
+    <node id="fix_70">
+      <data key="d6">fixation</data>
+      <data key="d7">1350.1675</data>
+      <data key="d8">290.5</data>
+      <data key="d9">951.8540000000504</data>
+      <data key="d10">975675.144</data>
+      <data key="d11">976622.998</data>
+    </node>
+    <node id="fix_71">
+      <data key="d6">fixation</data>
+      <data key="d7">1407.2025</data>
+      <data key="d8">290.5</data>
+      <data key="d9">231.9889999999432</data>
+      <data key="d10">976646.998</data>
+      <data key="d11">976874.988</data>
+    </node>
+    <node id="fix_72">
+      <data key="d6">fixation</data>
+      <data key="d7">523.4549999999999</data>
+      <data key="d8">382.5</data>
+      <data key="d9">123.99800000002142</data>
+      <data key="d10">976982.985</data>
+      <data key="d11">977102.983</data>
+    </node>
+    <node id="fix_73">
+      <data key="d6">fixation</data>
+      <data key="d7">353.05499999999995</data>
+      <data key="d8">382.5</data>
+      <data key="d9">144.00699999998324</data>
+      <data key="d10">977162.982</data>
+      <data key="d11">977302.989</data>
+    </node>
+    <node id="fix_74">
+      <data key="d6">fixation</data>
+      <data key="d7">321.46500000000003</data>
+      <data key="d8">382.5</data>
+      <data key="d9">811.875</data>
+      <data key="d10">977326.991</data>
+      <data key="d11">978134.866</data>
+    </node>
+    <node id="fix_75">
+      <data key="d6">fixation</data>
+      <data key="d7">405.3625</data>
+      <data key="d8">382.5</data>
+      <data key="d9">535.9930000000168</data>
+      <data key="d10">978202.88</data>
+      <data key="d11">978734.873</data>
+    </node>
+    <node id="fix_76">
+      <data key="d6">fixation</data>
+      <data key="d7">322.53</data>
+      <data key="d8">382.5</data>
+      <data key="d9">248.0100000000093</data>
+      <data key="d10">978782.878</data>
+      <data key="d11">979026.888</data>
+    </node>
+    <node id="fix_77">
+      <data key="d6">fixation</data>
+      <data key="d7">315.745</data>
+      <data key="d8">382.5</data>
+      <data key="d9">707.9780000000028</data>
+      <data key="d10">979150.857</data>
+      <data key="d11">979854.834</data>
+    </node>
+    <node id="fix_78">
+      <data key="d6">fixation</data>
+      <data key="d7">392.46</data>
+      <data key="d8">382.5</data>
+      <data key="d9">1019.780999999959</data>
+      <data key="d10">979878.836</data>
+      <data key="d11">980894.618</data>
+    </node>
+    <node id="fix_79">
+      <data key="d6">fixation</data>
+      <data key="d7">429.23</data>
+      <data key="d8">382.5</data>
+      <data key="d9">404.0230000000447</data>
+      <data key="d10">980918.622</data>
+      <data key="d11">981318.643</data>
+    </node>
+    <node id="fix_80">
+      <data key="d6">fixation</data>
+      <data key="d7">461.55</data>
+      <data key="d8">382.5</data>
+      <data key="d9">220.08399999991525</data>
+      <data key="d10">981342.655</data>
+      <data key="d11">981558.741</data>
+    </node>
+    <node id="fix_81">
+      <data key="d6">fixation</data>
+      <data key="d7">496.2725</data>
+      <data key="d8">382.5</data>
+      <data key="d9">159.90800000005402</data>
+      <data key="d10">981578.73</data>
+      <data key="d11">981734.64</data>
+    </node>
+    <node id="fix_82">
+      <data key="d6">fixation</data>
+      <data key="d7">434.2525</data>
+      <data key="d8">382.5</data>
+      <data key="d9">271.98199999995995</data>
+      <data key="d10">981766.63</data>
+      <data key="d11">982034.611</data>
+    </node>
+    <node id="fix_83">
+      <data key="d6">fixation</data>
+      <data key="d7">489.755</data>
+      <data key="d8">382.5</data>
+      <data key="d9">219.90299999993292</data>
+      <data key="d10">982058.613</data>
+      <data key="d11">982274.519</data>
+    </node>
+    <node id="fix_84">
+      <data key="d6">fixation</data>
+      <data key="d7">558.8725</data>
+      <data key="d8">382.5</data>
+      <data key="d9">520.0039999999572</data>
+      <data key="d10">982298.501</data>
+      <data key="d11">982814.504</data>
+    </node>
+    <node id="fix_85">
+      <data key="d6">fixation</data>
+      <data key="d7">509.665</data>
+      <data key="d8">382.5</data>
+      <data key="d9">196.0350000000326</data>
+      <data key="d10">982838.51</data>
+      <data key="d11">983030.545</data>
+    </node>
+    <node id="fix_86">
+      <data key="d6">fixation</data>
+      <data key="d7">605.475</data>
+      <data key="d8">382.5</data>
+      <data key="d9">123.99499999999534</data>
+      <data key="d10">983074.549</data>
+      <data key="d11">983194.545</data>
+    </node>
+    <node id="fix_87">
+      <data key="d6">fixation</data>
+      <data key="d7">661.905</data>
+      <data key="d8">382.5</data>
+      <data key="d9">411.7480000000214</data>
+      <data key="d10">983246.531</data>
+      <data key="d11">983654.286</data>
+    </node>
+    <node id="fix_88">
+      <data key="d6">fixation</data>
+      <data key="d7">733.805</data>
+      <data key="d8">382.5</data>
+      <data key="d9">1559.826000000001</data>
+      <data key="d10">983678.248</data>
+      <data key="d11">985234.071</data>
+    </node>
+    <node id="fix_89">
+      <data key="d6">fixation</data>
+      <data key="d7">753.52</data>
+      <data key="d8">382.5</data>
+      <data key="d9">560.1389999999665</data>
+      <data key="d10">985278.11</data>
+      <data key="d11">985834.248</data>
+    </node>
+    <node id="fix_90">
+      <data key="d6">fixation</data>
+      <data key="d7">786.885</data>
+      <data key="d8">382.5</data>
+      <data key="d9">479.9560000000056</data>
+      <data key="d10">985870.259</data>
+      <data key="d11">986346.217</data>
+    </node>
+    <node id="fix_91">
+      <data key="d6">fixation</data>
+      <data key="d7">779.1625</data>
+      <data key="d8">382.5</data>
+      <data key="d9">488.0960000000196</data>
+      <data key="d10">986514.016</data>
+      <data key="d11">986998.112</data>
+    </node>
+    <node id="fix_92">
+      <data key="d6">fixation</data>
+      <data key="d7">722.16</data>
+      <data key="d8">382.5</data>
+      <data key="d9">1651.844000000041</data>
+      <data key="d10">987018.113</data>
+      <data key="d11">988665.957</data>
+    </node>
+    <node id="fix_93">
+      <data key="d6">fixation</data>
+      <data key="d7">757.7049999999999</data>
+      <data key="d8">382.5</data>
+      <data key="d9">915.6930000000866</data>
+      <data key="d10">988693.955</data>
+      <data key="d11">989605.646</data>
+    </node>
+    <node id="fix_94">
+      <data key="d6">fixation</data>
+      <data key="d7">844.8599999999999</data>
+      <data key="d8">382.5</data>
+      <data key="d9">788.1239999999525</data>
+      <data key="d10">989677.691</data>
+      <data key="d11">990461.816</data>
+    </node>
+    <node id="fix_95">
+      <data key="d6">fixation</data>
+      <data key="d7">888.72</data>
+      <data key="d8">382.5</data>
+      <data key="d9">2535.8619999999646</data>
+      <data key="d10">990509.81</data>
+      <data key="d11">993041.674</data>
+    </node>
+    <node id="fix_96">
+      <data key="d6">fixation</data>
+      <data key="d7">909.15</data>
+      <data key="d8">382.5</data>
+      <data key="d9">291.9440000000177</data>
+      <data key="d10">993173.624</data>
+      <data key="d11">993461.57</data>
+    </node>
+    <node id="fix_97">
+      <data key="d6">fixation</data>
+      <data key="d7">940.16</data>
+      <data key="d8">382.5</data>
+      <data key="d9">207.97499999997672</data>
+      <data key="d10">993493.551</data>
+      <data key="d11">993697.526</data>
+    </node>
+    <node id="fix_98">
+      <data key="d6">fixation</data>
+      <data key="d7">985.71</data>
+      <data key="d8">382.5</data>
+      <data key="d9">628.0409999999683</data>
+      <data key="d10">993717.527</data>
+      <data key="d11">994341.566</data>
+    </node>
+    <node id="fix_99">
+      <data key="d6">fixation</data>
+      <data key="d7">1018.405</data>
+      <data key="d8">382.5</data>
+      <data key="d9">223.88300000003076</data>
+      <data key="d10">994369.57</data>
+      <data key="d11">994589.452</data>
+    </node>
+    <node id="fix_100">
+      <data key="d6">fixation</data>
+      <data key="d7">970.245</data>
+      <data key="d8">382.5</data>
+      <data key="d9">479.9510000000009</data>
+      <data key="d10">994641.46</data>
+      <data key="d11">995117.412</data>
+    </node>
+    <node id="fix_101">
+      <data key="d6">fixation</data>
+      <data key="d7">977.9175</data>
+      <data key="d8">382.5</data>
+      <data key="d9">279.91399999998976</data>
+      <data key="d10">995149.402</data>
+      <data key="d11">995425.315</data>
+    </node>
+    <node id="fix_102">
+      <data key="d6">fixation</data>
+      <data key="d7">1024.315</data>
+      <data key="d8">382.5</data>
+      <data key="d9">292.0079999999143</data>
+      <data key="d10">995465.322</data>
+      <data key="d11">995753.331</data>
+    </node>
+    <node id="fix_103">
+      <data key="d6">fixation</data>
+      <data key="d7">1010.8975</data>
+      <data key="d8">382.5</data>
+      <data key="d9">312.0239999999758</data>
+      <data key="d10">995793.327</data>
+      <data key="d11">996101.35</data>
+    </node>
+    <node id="fix_104">
+      <data key="d6">fixation</data>
+      <data key="d7">1046.875</data>
+      <data key="d8">382.5</data>
+      <data key="d9">731.8080000000773</data>
+      <data key="d10">996133.352</data>
+      <data key="d11">996861.164</data>
+    </node>
+    <node id="fix_105">
+      <data key="d6">fixation</data>
+      <data key="d7">1083.6350000000002</data>
+      <data key="d8">382.5</data>
+      <data key="d9">151.9320000000298</data>
+      <data key="d10">996885.141</data>
+      <data key="d11">997033.07</data>
+    </node>
+    <node id="fix_106">
+      <data key="d6">fixation</data>
+      <data key="d7">1145.5549999999998</data>
+      <data key="d8">382.5</data>
+      <data key="d9">2459.97199999995</data>
+      <data key="d10">997065.094</data>
+      <data key="d11">999521.069</data>
+    </node>
+    <node id="fix_107">
+      <data key="d6">fixation</data>
+      <data key="d7">1119.885</data>
+      <data key="d8">382.5</data>
+      <data key="d9">139.829000000027</data>
+      <data key="d10">999537.057</data>
+      <data key="d11">999672.891</data>
+    </node>
+    <node id="fix_108">
+      <data key="d6">fixation</data>
+      <data key="d7">1151.64</data>
+      <data key="d8">382.5</data>
+      <data key="d9">424.04200000001583</data>
+      <data key="d10">999680.885</data>
+      <data key="d11">1000100.927</data>
+    </node>
+    <node id="fix_109">
+      <data key="d6">fixation</data>
+      <data key="d7">1180.5500000000002</data>
+      <data key="d8">382.5</data>
+      <data key="d9">780.0299999999115</data>
+      <data key="d10">1000124.925</data>
+      <data key="d11">1000900.961</data>
+    </node>
+    <node id="fix_110">
+      <data key="d6">fixation</data>
+      <data key="d7">1253.8625</data>
+      <data key="d8">382.5</data>
+      <data key="d9">503.8769999999786</data>
+      <data key="d10">1000924.927</data>
+      <data key="d11">1001424.803</data>
+    </node>
+    <node id="fix_111">
+      <data key="d6">fixation</data>
+      <data key="d7">1319.855</data>
+      <data key="d8">382.5</data>
+      <data key="d9">1515.8919999999923</data>
+      <data key="d10">1001508.809</data>
+      <data key="d11">1003020.7</data>
+    </node>
+    <node id="fix_112">
+      <data key="d6">fixation</data>
+      <data key="d7">1348.875</data>
+      <data key="d8">382.5</data>
+      <data key="d9">1083.8020000000251</data>
+      <data key="d10">1003044.704</data>
+      <data key="d11">1004124.502</data>
+    </node>
+    <node id="fix_113">
+      <data key="d6">fixation</data>
+      <data key="d7">1390.755</data>
+      <data key="d8">382.5</data>
+      <data key="d9">1156.0540000000035</data>
+      <data key="d10">1004160.523</data>
+      <data key="d11">1005312.576</data>
+    </node>
+    <node id="fix_114">
+      <data key="d6">fixation</data>
+      <data key="d7">593.0825</data>
+      <data key="d8">474.5</data>
+      <data key="d9">159.92399999999907</data>
+      <data key="d10">1005384.551</data>
+      <data key="d11">1005540.477</data>
+    </node>
+    <node id="fix_115">
+      <data key="d6">fixation</data>
+      <data key="d7">309.345</data>
+      <data key="d8">474.5</data>
+      <data key="d9">1067.9629999999888</data>
+      <data key="d10">1005644.452</data>
+      <data key="d11">1006708.414</data>
+    </node>
+    <node id="fix_116">
+      <data key="d6">fixation</data>
+      <data key="d7">315.36</data>
+      <data key="d8">474.5</data>
+      <data key="d9">1659.76800000004</data>
+      <data key="d10">1006744.416</data>
+      <data key="d11">1008400.183</data>
+    </node>
+    <node id="fix_117">
+      <data key="d6">fixation</data>
+      <data key="d7">357.15500000000003</data>
+      <data key="d8">474.5</data>
+      <data key="d9">463.9729999999981</data>
+      <data key="d10">1008424.186</data>
+      <data key="d11">1008884.16</data>
+    </node>
+    <node id="fix_118">
+      <data key="d6">fixation</data>
+      <data key="d7">406.34</data>
+      <data key="d8">474.5</data>
+      <data key="d9">404.122999999905</data>
+      <data key="d10">1009044.121</data>
+      <data key="d11">1009444.241</data>
+    </node>
+    <node id="fix_119">
+      <data key="d6">fixation</data>
+      <data key="d7">426.8775</data>
+      <data key="d8">474.5</data>
+      <data key="d9">167.95699999993667</data>
+      <data key="d10">1009480.261</data>
+      <data key="d11">1009644.221</data>
+    </node>
+    <node id="fix_120">
+      <data key="d6">fixation</data>
+      <data key="d7">503.11</data>
+      <data key="d8">474.5</data>
+      <data key="d9">743.8910000000615</data>
+      <data key="d10">1009668.205</data>
+      <data key="d11">1010408.096</data>
+    </node>
+    <node id="fix_121">
+      <data key="d6">fixation</data>
+      <data key="d7">517.065</data>
+      <data key="d8">474.5</data>
+      <data key="d9">83.97299999999814</data>
+      <data key="d10">1010620.032</data>
+      <data key="d11">1010700.006</data>
+    </node>
+    <node id="fix_122">
+      <data key="d6">fixation</data>
+      <data key="d7">613.865</data>
+      <data key="d8">474.5</data>
+      <data key="d9">1411.908999999985</data>
+      <data key="d10">1010735.996</data>
+      <data key="d11">1012143.905</data>
+    </node>
+    <node id="fix_123">
+      <data key="d6">fixation</data>
+      <data key="d7">678.8299999999999</data>
+      <data key="d8">474.5</data>
+      <data key="d9">216.00900000007823</data>
+      <data key="d10">1012171.906</data>
+      <data key="d11">1012383.915</data>
+    </node>
+    <node id="fix_124">
+      <data key="d6">fixation</data>
+      <data key="d7">722.08</data>
+      <data key="d8">474.5</data>
+      <data key="d9">199.85999999998603</data>
+      <data key="d10">1012407.915</data>
+      <data key="d11">1012603.783</data>
+    </node>
+    <node id="fix_125">
+      <data key="d6">fixation</data>
+      <data key="d7">680.925</data>
+      <data key="d8">474.5</data>
+      <data key="d9">203.97199999995064</data>
+      <data key="d10">1012643.707</data>
+      <data key="d11">1012843.674</data>
+    </node>
+    <node id="fix_126">
+      <data key="d6">fixation</data>
+      <data key="d7">784.6800000000001</data>
+      <data key="d8">474.5</data>
+      <data key="d9">700.0359999999637</data>
+      <data key="d10">1012887.735</data>
+      <data key="d11">1013583.772</data>
+    </node>
+    <node id="fix_127">
+      <data key="d6">fixation</data>
+      <data key="d7">865.3875</data>
+      <data key="d8">474.5</data>
+      <data key="d9">239.9800000000978</data>
+      <data key="d10">1013607.766</data>
+      <data key="d11">1013843.746</data>
+    </node>
+    <node id="fix_128">
+      <data key="d6">fixation</data>
+      <data key="d7">967.485</data>
+      <data key="d8">474.5</data>
+      <data key="d9">351.8059999999823</data>
+      <data key="d10">1013875.75</data>
+      <data key="d11">1014223.554</data>
+    </node>
+    <node id="fix_129">
+      <data key="d6">fixation</data>
+      <data key="d7">920.42</data>
+      <data key="d8">474.5</data>
+      <data key="d9">676.0969999999506</data>
+      <data key="d10">1014251.567</data>
+      <data key="d11">1014923.664</data>
+    </node>
+    <node id="fix_130">
+      <data key="d6">fixation</data>
+      <data key="d7">1067.375</data>
+      <data key="d8">474.5</data>
+      <data key="d9">327.94699999992736</data>
+      <data key="d10">1014967.665</data>
+      <data key="d11">1015291.612</data>
+    </node>
+    <node id="fix_131">
+      <data key="d6">fixation</data>
+      <data key="d7">1113.5875</data>
+      <data key="d8">474.5</data>
+      <data key="d9">207.93299999996088</data>
+      <data key="d10">1015331.618</data>
+      <data key="d11">1015535.553</data>
+    </node>
+    <node id="fix_132">
+      <data key="d6">fixation</data>
+      <data key="d7">1082.955</data>
+      <data key="d8">474.5</data>
+      <data key="d9">327.9660000000149</data>
+      <data key="d10">1015559.538</data>
+      <data key="d11">1015883.502</data>
+    </node>
+    <node id="fix_133">
+      <data key="d6">fixation</data>
+      <data key="d7">1155.385</data>
+      <data key="d8">474.5</data>
+      <data key="d9">239.99599999992645</data>
+      <data key="d10">1015923.518</data>
+      <data key="d11">1016159.514</data>
+    </node>
+    <node id="fix_134">
+      <data key="d6">fixation</data>
+      <data key="d7">1228.62</data>
+      <data key="d8">474.5</data>
+      <data key="d9">1383.89300000004</data>
+      <data key="d10">1016203.515</data>
+      <data key="d11">1017583.408</data>
+    </node>
+    <node id="fix_135">
+      <data key="d6">fixation</data>
+      <data key="d7">1280.995</data>
+      <data key="d8">474.5</data>
+      <data key="d9">827.923000000068</data>
+      <data key="d10">1017619.404</data>
+      <data key="d11">1018443.329</data>
+    </node>
+    <node id="fix_136">
+      <data key="d6">fixation</data>
+      <data key="d7">1254.605</data>
+      <data key="d8">474.5</data>
+      <data key="d9">659.9050000000279</data>
+      <data key="d10">1018467.318</data>
+      <data key="d11">1019123.223</data>
+    </node>
+    <node id="fix_137">
+      <data key="d6">fixation</data>
+      <data key="d7">1296.2975</data>
+      <data key="d8">474.5</data>
+      <data key="d9">192.0549999999348</data>
+      <data key="d10">1019155.226</data>
+      <data key="d11">1019343.281</data>
+    </node>
+    <node id="fix_138">
+      <data key="d6">fixation</data>
+      <data key="d7">1368.0549999999998</data>
+      <data key="d8">474.5</data>
+      <data key="d9">591.9139999999898</data>
+      <data key="d10">1019375.28</data>
+      <data key="d11">1019963.196</data>
+    </node>
+    <node id="fix_139">
+      <data key="d6">fixation</data>
+      <data key="d7">945.59</data>
+      <data key="d8">474.5</data>
+      <data key="d9">119.9560000000056</data>
+      <data key="d10">1020019.172</data>
+      <data key="d11">1020135.129</data>
+    </node>
+    <node id="fix_140">
+      <data key="d6">fixation</data>
+      <data key="d7">445.76</data>
+      <data key="d8">566.5</data>
+      <data key="d9">156.0350000000326</data>
+      <data key="d10">1020207.142</data>
+      <data key="d11">1020359.177</data>
+    </node>
+    <node id="fix_141">
+      <data key="d6">fixation</data>
+      <data key="d7">336.3175</data>
+      <data key="d8">566.5</data>
+      <data key="d9">207.9890000000596</data>
+      <data key="d10">1020387.178</data>
+      <data key="d11">1020591.168</data>
+    </node>
+    <node id="fix_142">
+      <data key="d6">fixation</data>
+      <data key="d7">293.48</data>
+      <data key="d8">566.5</data>
+      <data key="d9">684.0009999999311</data>
+      <data key="d10">1020623.162</data>
+      <data key="d11">1021303.161</data>
+    </node>
+    <node id="fix_143">
+      <data key="d6">fixation</data>
+      <data key="d7">333.33500000000004</data>
+      <data key="d8">566.5</data>
+      <data key="d9">643.8589999999385</data>
+      <data key="d10">1021339.175</data>
+      <data key="d11">1021979.033</data>
+    </node>
+    <node id="fix_144">
+      <data key="d6">fixation</data>
+      <data key="d7">340.39</data>
+      <data key="d8">566.5</data>
+      <data key="d9">499.939000000013</data>
+      <data key="d10">1021987.034</data>
+      <data key="d11">1022482.974</data>
+    </node>
+    <node id="fix_145">
+      <data key="d6">fixation</data>
+      <data key="d7">371.88</data>
+      <data key="d8">566.5</data>
+      <data key="d9">307.91500000003725</data>
+      <data key="d10">1022518.967</data>
+      <data key="d11">1022822.892</data>
+    </node>
+    <node id="fix_146">
+      <data key="d6">fixation</data>
+      <data key="d7">312.855</data>
+      <data key="d8">566.5</data>
+      <data key="d9">636.1089999999385</data>
+      <data key="d10">1022850.824</data>
+      <data key="d11">1023482.931</data>
+    </node>
+    <node id="fix_147">
+      <data key="d6">fixation</data>
+      <data key="d7">343.2525</data>
+      <data key="d8">566.5</data>
+      <data key="d9">624.0219999999972</data>
+      <data key="d10">1023506.943</data>
+      <data key="d11">1024126.963</data>
+    </node>
+    <node id="fix_148">
+      <data key="d6">fixation</data>
+      <data key="d7">320.58</data>
+      <data key="d8">566.5</data>
+      <data key="d9">147.69800000009127</data>
+      <data key="d10">1024198.869</data>
+      <data key="d11">1024342.566</data>
+    </node>
+    <node id="fix_149">
+      <data key="d6">fixation</data>
+      <data key="d7">361.745</data>
+      <data key="d8">566.5</data>
+      <data key="d9">588.2210000000196</data>
+      <data key="d10">1024378.593</data>
+      <data key="d11">1024962.814</data>
+    </node>
+    <node id="fix_150">
+      <data key="d6">fixation</data>
+      <data key="d7">392.05</data>
+      <data key="d8">566.5</data>
+      <data key="d9">795.6680000000633</data>
+      <data key="d10">1024990.813</data>
+      <data key="d11">1025782.482</data>
+    </node>
+    <node id="fix_151">
+      <data key="d6">fixation</data>
+      <data key="d7">493.68</data>
+      <data key="d8">566.5</data>
+      <data key="d9">308.13000000000466</data>
+      <data key="d10">1025818.507</data>
+      <data key="d11">1026122.636</data>
+    </node>
+    <node id="fix_152">
+      <data key="d6">fixation</data>
+      <data key="d7">460.115</data>
+      <data key="d8">566.5</data>
+      <data key="d9">340.01900000008754</data>
+      <data key="d10">1026146.639</data>
+      <data key="d11">1026482.659</data>
+    </node>
+    <node id="fix_153">
+      <data key="d6">fixation</data>
+      <data key="d7">527.5775</data>
+      <data key="d8">566.5</data>
+      <data key="d9">535.9459999999963</data>
+      <data key="d10">1026510.648</data>
+      <data key="d11">1027042.599</data>
+    </node>
+    <node id="fix_154">
+      <data key="d6">fixation</data>
+      <data key="d7">587.55</data>
+      <data key="d8">566.5</data>
+      <data key="d9">159.8299999999581</data>
+      <data key="d10">1027066.571</data>
+      <data key="d11">1027222.401</data>
+    </node>
+    <node id="fix_155">
+      <data key="d6">fixation</data>
+      <data key="d7">545.03</data>
+      <data key="d8">566.5</data>
+      <data key="d9">964.1149999999908</data>
+      <data key="d10">1027246.398</data>
+      <data key="d11">1028206.514</data>
+    </node>
+    <node id="fix_156">
+      <data key="d6">fixation</data>
+      <data key="d7">537.0899999999999</data>
+      <data key="d8">566.5</data>
+      <data key="d9">927.9060000000754</data>
+      <data key="d10">1028338.499</data>
+      <data key="d11">1029262.407</data>
+    </node>
+    <node id="fix_157">
+      <data key="d6">fixation</data>
+      <data key="d7">586.77</data>
+      <data key="d8">566.5</data>
+      <data key="d9">115.95700000005309</data>
+      <data key="d10">1029286.397</data>
+      <data key="d11">1029398.355</data>
+    </node>
+    <node id="fix_158">
+      <data key="d6">fixation</data>
+      <data key="d7">535.5975000000001</data>
+      <data key="d8">566.5</data>
+      <data key="d9">80.00500000000466</data>
+      <data key="d10">1029554.323</data>
+      <data key="d11">1029630.328</data>
+    </node>
+    <node id="fix_159">
+      <data key="d6">fixation</data>
+      <data key="d7">550.3775</data>
+      <data key="d8">566.5</data>
+      <data key="d9">463.7509999999311</data>
+      <data key="d10">1029642.329</data>
+      <data key="d11">1030102.08</data>
+    </node>
+    <node id="fix_160">
+      <data key="d6">fixation</data>
+      <data key="d7">582.7974999999999</data>
+      <data key="d8">566.5</data>
+      <data key="d9">464.1450000000186</data>
+      <data key="d10">1030134.084</data>
+      <data key="d11">1030594.229</data>
+    </node>
+    <node id="fix_161">
+      <data key="d6">fixation</data>
+      <data key="d7">633.0074999999999</data>
+      <data key="d8">566.5</data>
+      <data key="d9">431.93599999998696</data>
+      <data key="d10">1030626.23</data>
+      <data key="d11">1031054.167</data>
+    </node>
+    <node id="fix_162">
+      <data key="d6">fixation</data>
+      <data key="d7">700.355</data>
+      <data key="d8">566.5</data>
+      <data key="d9">531.9710000000196</data>
+      <data key="d10">1031106.161</data>
+      <data key="d11">1031634.133</data>
+    </node>
+    <node id="fix_163">
+      <data key="d6">fixation</data>
+      <data key="d7">781.56</data>
+      <data key="d8">566.5</data>
+      <data key="d9">228.00800000003076</data>
+      <data key="d10">1031670.129</data>
+      <data key="d11">1031894.136</data>
+    </node>
+    <node id="fix_164">
+      <data key="d6">fixation</data>
+      <data key="d7">754.095</data>
+      <data key="d8">566.5</data>
+      <data key="d9">319.9429999999702</data>
+      <data key="d10">1031918.135</data>
+      <data key="d11">1032234.078</data>
+    </node>
+    <node id="fix_165">
+      <data key="d6">fixation</data>
+      <data key="d7">799.7725</data>
+      <data key="d8">566.5</data>
+      <data key="d9">360.0679999999702</data>
+      <data key="d10">1032258.079</data>
+      <data key="d11">1032614.147</data>
+    </node>
+    <node id="fix_166">
+      <data key="d6">fixation</data>
+      <data key="d7">862.415</data>
+      <data key="d8">566.5</data>
+      <data key="d9">147.96100000001024</data>
+      <data key="d10">1032650.148</data>
+      <data key="d11">1032794.111</data>
+    </node>
+    <node id="fix_167">
+      <data key="d6">fixation</data>
+      <data key="d7">879.1025</data>
+      <data key="d8">566.5</data>
+      <data key="d9">431.90200000000186</data>
+      <data key="d10">1032826.092</data>
+      <data key="d11">1033253.993</data>
+    </node>
+    <node id="fix_168">
+      <data key="d6">fixation</data>
+      <data key="d7">910.8475</data>
+      <data key="d8">566.5</data>
+      <data key="d9">136.00300000002608</data>
+      <data key="d10">1033282.0</data>
+      <data key="d11">1033414.004</data>
+    </node>
+    <node id="fix_169">
+      <data key="d6">fixation</data>
+      <data key="d7">984.63</data>
+      <data key="d8">566.5</data>
+      <data key="d9">652.0239999999758</data>
+      <data key="d10">1033446.0</data>
+      <data key="d11">1034094.023</data>
+    </node>
+    <node id="fix_170">
+      <data key="d6">fixation</data>
+      <data key="d7">1058.5025</data>
+      <data key="d8">566.5</data>
+      <data key="d9">1111.8339999999152</data>
+      <data key="d10">1034130.033</data>
+      <data key="d11">1035237.865</data>
+    </node>
+    <node id="fix_171">
+      <data key="d6">fixation</data>
+      <data key="d7">1174.835</data>
+      <data key="d8">566.5</data>
+      <data key="d9">303.97400000004563</data>
+      <data key="d10">1035277.884</data>
+      <data key="d11">1035577.859</data>
+    </node>
+    <node id="fix_172">
+      <data key="d6">fixation</data>
+      <data key="d7">1156.96</data>
+      <data key="d8">566.5</data>
+      <data key="d9">595.9930000000168</data>
+      <data key="d10">1035797.766</data>
+      <data key="d11">1036389.76</data>
+    </node>
+    <node id="fix_173">
+      <data key="d6">fixation</data>
+      <data key="d7">963.015</data>
+      <data key="d8">566.5</data>
+      <data key="d9">676.0069999999832</data>
+      <data key="d10">1036425.75</data>
+      <data key="d11">1037097.758</data>
+    </node>
+    <node id="fix_174">
+      <data key="d6">fixation</data>
+      <data key="d7">932.47</data>
+      <data key="d8">566.5</data>
+      <data key="d9">403.7320000000764</data>
+      <data key="d10">1037129.752</data>
+      <data key="d11">1037529.482</data>
+    </node>
+    <node id="fix_175">
+      <data key="d6">fixation</data>
+      <data key="d7">1005.585</data>
+      <data key="d8">566.5</data>
+      <data key="d9">172.09799999999814</data>
+      <data key="d10">1037601.515</data>
+      <data key="d11">1037769.613</data>
+    </node>
+    <node id="fix_176">
+      <data key="d6">fixation</data>
+      <data key="d7">1057.615</data>
+      <data key="d8">566.5</data>
+      <data key="d9">176.0439999999944</data>
+      <data key="d10">1037785.615</data>
+      <data key="d11">1037957.659</data>
+    </node>
+    <node id="fix_177">
+      <data key="d6">fixation</data>
+      <data key="d7">902.09</data>
+      <data key="d8">566.5</data>
+      <data key="d9">591.9179999999469</data>
+      <data key="d10">1037989.662</data>
+      <data key="d11">1038577.58</data>
+    </node>
+    <node id="fix_178">
+      <data key="d6">fixation</data>
+      <data key="d7">1005.71</data>
+      <data key="d8">566.5</data>
+      <data key="d9">179.87099999992645</data>
+      <data key="d10">1038601.582</data>
+      <data key="d11">1038777.458</data>
+    </node>
+    <node id="fix_179">
+      <data key="d6">fixation</data>
+      <data key="d7">1070.95</data>
+      <data key="d8">566.5</data>
+      <data key="d9">243.99600000004284</data>
+      <data key="d10">1038821.406</data>
+      <data key="d11">1039061.398</data>
+    </node>
+    <node id="fix_180">
+      <data key="d6">fixation</data>
+      <data key="d7">1038.955</data>
+      <data key="d8">566.5</data>
+      <data key="d9">392.0329999999376</data>
+      <data key="d10">1039069.405</data>
+      <data key="d11">1039457.439</data>
+    </node>
+    <node id="fix_181">
+      <data key="d6">fixation</data>
+      <data key="d7">1075.995</data>
+      <data key="d8">566.5</data>
+      <data key="d9">284.01900000008754</data>
+      <data key="d10">1039489.433</data>
+      <data key="d11">1039769.451</data>
+    </node>
+    <node id="fix_182">
+      <data key="d6">fixation</data>
+      <data key="d7">1055.42</data>
+      <data key="d8">566.5</data>
+      <data key="d9">499.7569999999832</data>
+      <data key="d10">1039801.46</data>
+      <data key="d11">1040297.215</data>
+    </node>
+    <node id="fix_183">
+      <data key="d6">fixation</data>
+      <data key="d7">1091.3</data>
+      <data key="d8">566.5</data>
+      <data key="d9">976.0969999999506</data>
+      <data key="d10">1040325.231</data>
+      <data key="d11">1041297.328</data>
+    </node>
+    <node id="fix_184">
+      <data key="d6">fixation</data>
+      <data key="d7">1108.46</data>
+      <data key="d8">566.5</data>
+      <data key="d9">172.0100000000093</data>
+      <data key="d10">1041309.328</data>
+      <data key="d11">1041477.338</data>
+    </node>
+    <node id="fix_185">
+      <data key="d6">fixation</data>
+      <data key="d7">1077.11</data>
+      <data key="d8">566.5</data>
+      <data key="d9">267.7689999999712</data>
+      <data key="d10">1041501.339</data>
+      <data key="d11">1041765.106</data>
+    </node>
+    <node id="fix_186">
+      <data key="d6">fixation</data>
+      <data key="d7">1033.1525</data>
+      <data key="d8">566.5</data>
+      <data key="d9">192.07499999995343</data>
+      <data key="d10">1041925.182</data>
+      <data key="d11">1042113.255</data>
+    </node>
+    <node id="fix_187">
+      <data key="d6">fixation</data>
+      <data key="d7">1094.7725</data>
+      <data key="d8">566.5</data>
+      <data key="d9">159.9299999999348</data>
+      <data key="d10">1042137.253</data>
+      <data key="d11">1042293.185</data>
+    </node>
+    <node id="fix_188">
+      <data key="d6">fixation</data>
+      <data key="d7">1162.5975</data>
+      <data key="d8">566.5</data>
+      <data key="d9">927.844999999972</data>
+      <data key="d10">1042317.174</data>
+      <data key="d11">1043241.016</data>
+    </node>
+    <node id="fix_189">
+      <data key="d6">fixation</data>
+      <data key="d7">1205.8000000000002</data>
+      <data key="d8">566.5</data>
+      <data key="d9">1240.048999999999</data>
+      <data key="d10">1043257.027</data>
+      <data key="d11">1044493.075</data>
+    </node>
+    <node id="fix_190">
+      <data key="d6">fixation</data>
+      <data key="d7">1106.605</data>
+      <data key="d8">566.5</data>
+      <data key="d9">539.8530000000028</data>
+      <data key="d10">1044517.082</data>
+      <data key="d11">1045052.935</data>
+    </node>
+    <node id="fix_191">
+      <data key="d6">fixation</data>
+      <data key="d7">1188.76</data>
+      <data key="d8">566.5</data>
+      <data key="d9">671.9700000000885</data>
+      <data key="d10">1045088.933</data>
+      <data key="d11">1045756.903</data>
+    </node>
+    <node id="fix_192">
+      <data key="d6">fixation</data>
+      <data key="d7">1291.58</data>
+      <data key="d8">566.5</data>
+      <data key="d9">419.9009999999544</data>
+      <data key="d10">1045796.902</data>
+      <data key="d11">1046212.804</data>
+    </node>
+    <node id="fix_193">
+      <data key="d6">fixation</data>
+      <data key="d7">1240.225</data>
+      <data key="d8">566.5</data>
+      <data key="d9">476.015000000014</data>
+      <data key="d10">1046256.801</data>
+      <data key="d11">1046728.816</data>
+    </node>
+    <node id="fix_194">
+      <data key="d6">fixation</data>
+      <data key="d7">1318.035</data>
+      <data key="d8">566.5</data>
+      <data key="d9">435.9660000000149</data>
+      <data key="d10">1046760.816</data>
+      <data key="d11">1047192.783</data>
+    </node>
+    <node id="fix_195">
+      <data key="d6">fixation</data>
+      <data key="d7">1366.7975</data>
+      <data key="d8">566.5</data>
+      <data key="d9">191.9629999999888</data>
+      <data key="d10">1047224.778</data>
+      <data key="d11">1047412.743</data>
+    </node>
+    <node id="fix_196">
+      <data key="d6">fixation</data>
+      <data key="d7">1417.1</data>
+      <data key="d8">566.5</data>
+      <data key="d9">487.95000000006985</data>
+      <data key="d10">1047436.73</data>
+      <data key="d11">1047920.68</data>
+    </node>
+    <node id="fix_197">
+      <data key="d6">fixation</data>
+      <data key="d7">586.0699999999999</data>
+      <data key="d8">658.5</data>
+      <data key="d9">155.9660000000149</data>
+      <data key="d10">1048000.688</data>
+      <data key="d11">1048152.655</data>
+    </node>
+    <node id="fix_198">
+      <data key="d6">fixation</data>
+      <data key="d7">310.295</data>
+      <data key="d8">658.5</data>
+      <data key="d9">735.8409999998985</data>
+      <data key="d10">1048192.65</data>
+      <data key="d11">1048924.497</data>
+    </node>
+    <node id="fix_199">
+      <data key="d6">fixation</data>
+      <data key="d7">274.58500000000004</data>
+      <data key="d8">658.5</data>
+      <data key="d9">139.95800000010058</data>
+      <data key="d10">1048956.463</data>
+      <data key="d11">1049092.42</data>
+    </node>
+    <node id="fix_200">
+      <data key="d6">fixation</data>
+      <data key="d7">400.85</data>
+      <data key="d8">658.5</data>
+      <data key="d9">476.122999999905</data>
+      <data key="d10">1049132.432</data>
+      <data key="d11">1049604.558</data>
+    </node>
+    <node id="fix_201">
+      <data key="d6">fixation</data>
+      <data key="d7">473.15</data>
+      <data key="d8">658.5</data>
+      <data key="d9">480.0549999999348</data>
+      <data key="d10">1049644.533</data>
+      <data key="d11">1050120.588</data>
+    </node>
+    <node id="fix_202">
+      <data key="d6">fixation</data>
+      <data key="d7">564.7325000000001</data>
+      <data key="d8">658.5</data>
+      <data key="d9">639.780999999959</data>
+      <data key="d10">1050156.592</data>
+      <data key="d11">1050792.373</data>
+    </node>
+    <node id="fix_203">
+      <data key="d6">fixation</data>
+      <data key="d7">621.7025</data>
+      <data key="d8">658.5</data>
+      <data key="d9">648.0079999999143</data>
+      <data key="d10">1050816.371</data>
+      <data key="d11">1051460.381</data>
+    </node>
+    <node id="fix_204">
+      <data key="d6">fixation</data>
+      <data key="d7">656.815</data>
+      <data key="d8">658.5</data>
+      <data key="d9">323.9089999999851</data>
+      <data key="d10">1051492.369</data>
+      <data key="d11">1051812.285</data>
+    </node>
+    <node id="fix_205">
+      <data key="d6">fixation</data>
+      <data key="d7">702.355</data>
+      <data key="d8">658.5</data>
+      <data key="d9">280.0100000000093</data>
+      <data key="d10">1051836.241</data>
+      <data key="d11">1052112.246</data>
+    </node>
+    <node id="fix_206">
+      <data key="d6">fixation</data>
+      <data key="d7">641.515</data>
+      <data key="d8">658.5</data>
+      <data key="d9">300.10599999991246</data>
+      <data key="d10">1052136.273</data>
+      <data key="d11">1052432.377</data>
+    </node>
+    <node id="fix_207">
+      <data key="d6">fixation</data>
+      <data key="d7">739.39</data>
+      <data key="d8">658.5</data>
+      <data key="d9">399.8730000001378</data>
+      <data key="d10">1052476.403</data>
+      <data key="d11">1052872.275</data>
+    </node>
+    <node id="fix_208">
+      <data key="d6">fixation</data>
+      <data key="d7">804.525</data>
+      <data key="d8">658.5</data>
+      <data key="d9">367.7709999999497</data>
+      <data key="d10">1052896.281</data>
+      <data key="d11">1053260.06</data>
+    </node>
+    <node id="fix_209">
+      <data key="d6">fixation</data>
+      <data key="d7">787.935</data>
+      <data key="d8">658.5</data>
+      <data key="d9">400.1830000001937</data>
+      <data key="d10">1053295.981</data>
+      <data key="d11">1053692.164</data>
+    </node>
+    <node id="fix_210">
+      <data key="d6">fixation</data>
+      <data key="d7">719.89</data>
+      <data key="d8">658.5</data>
+      <data key="d9">260.0329999998212</data>
+      <data key="d10">1053716.168</data>
+      <data key="d11">1053972.201</data>
+    </node>
+    <node id="fix_211">
+      <data key="d6">fixation</data>
+      <data key="d7">638.075</data>
+      <data key="d8">658.5</data>
+      <data key="d9">299.9680000001099</data>
+      <data key="d10">1053996.203</data>
+      <data key="d11">1054292.172</data>
+    </node>
+    <node id="fix_212">
+      <data key="d6">fixation</data>
+      <data key="d7">607.825</data>
+      <data key="d8">658.5</data>
+      <data key="d9">279.91599999996834</data>
+      <data key="d10">1054316.164</data>
+      <data key="d11">1054592.084</data>
+    </node>
+    <node id="fix_213">
+      <data key="d6">fixation</data>
+      <data key="d7">683.9525</data>
+      <data key="d8">658.5</data>
+      <data key="d9">239.92000000015832</data>
+      <data key="d10">1054616.062</data>
+      <data key="d11">1054851.98</data>
+    </node>
+    <node id="fix_214">
+      <data key="d6">fixation</data>
+      <data key="d7">712.2925</data>
+      <data key="d8">658.5</data>
+      <data key="d9">216.0869999998249</data>
+      <data key="d10">1054879.995</data>
+      <data key="d11">1055092.081</data>
+    </node>
+    <node id="fix_215">
+      <data key="d6">fixation</data>
+      <data key="d7">796.96</data>
+      <data key="d8">658.5</data>
+      <data key="d9">639.9599999999627</data>
+      <data key="d10">1055116.09</data>
+      <data key="d11">1055752.05</data>
+    </node>
+    <node id="fix_216">
+      <data key="d6">fixation</data>
+      <data key="d7">837.625</data>
+      <data key="d8">658.5</data>
+      <data key="d9">260.0139999999665</data>
+      <data key="d10">1055776.051</data>
+      <data key="d11">1056032.067</data>
+    </node>
+    <node id="fix_217">
+      <data key="d6">fixation</data>
+      <data key="d7">910.515</data>
+      <data key="d8">658.5</data>
+      <data key="d9">535.8689999999478</data>
+      <data key="d10">1056060.053</data>
+      <data key="d11">1056591.92</data>
+    </node>
+    <node id="fix_218">
+      <data key="d6">fixation</data>
+      <data key="d7">879.345</data>
+      <data key="d8">658.5</data>
+      <data key="d9">439.9930000000168</data>
+      <data key="d10">1056615.93</data>
+      <data key="d11">1057051.924</data>
+    </node>
+    <node id="fix_219">
+      <data key="d6">fixation</data>
+      <data key="d7">968.4525</data>
+      <data key="d8">658.5</data>
+      <data key="d9">191.9760000000242</data>
+      <data key="d10">1057083.913</data>
+      <data key="d11">1057271.889</data>
+    </node>
+    <node id="fix_220">
+      <data key="d6">fixation</data>
+      <data key="d7">1038.2075</data>
+      <data key="d8">658.5</data>
+      <data key="d9">727.9490000000224</data>
+      <data key="d10">1057295.892</data>
+      <data key="d11">1058019.842</data>
+    </node>
+    <node id="fix_221">
+      <data key="d6">fixation</data>
+      <data key="d7">1039.555</data>
+      <data key="d8">658.5</data>
+      <data key="d9">83.99700000020675</data>
+      <data key="d10">1058179.802</data>
+      <data key="d11">1058259.799</data>
+    </node>
+    <node id="fix_222">
+      <data key="d6">fixation</data>
+      <data key="d7">1128.675</data>
+      <data key="d8">658.5</data>
+      <data key="d9">420.0010000001639</data>
+      <data key="d10">1058311.805</data>
+      <data key="d11">1058727.807</data>
+    </node>
+    <node id="fix_223">
+      <data key="d6">fixation</data>
+      <data key="d7">1095.44</data>
+      <data key="d8">658.5</data>
+      <data key="d9">627.8549999999814</data>
+      <data key="d10">1058755.804</data>
+      <data key="d11">1059379.659</data>
+    </node>
+    <node id="fix_224">
+      <data key="d6">fixation</data>
+      <data key="d7">1131.865</data>
+      <data key="d8">658.5</data>
+      <data key="d9">259.9930000000168</data>
+      <data key="d10">1059415.658</data>
+      <data key="d11">1059671.651</data>
+    </node>
+    <node id="fix_225">
+      <data key="d6">fixation</data>
+      <data key="d7">1204.8875</data>
+      <data key="d8">658.5</data>
+      <data key="d9">399.9920000000857</data>
+      <data key="d10">1059695.653</data>
+      <data key="d11">1060091.644</data>
+    </node>
+    <node id="fix_226">
+      <data key="d6">fixation</data>
+      <data key="d7">1272.6925</data>
+      <data key="d8">658.5</data>
+      <data key="d9">1343.8940000000875</data>
+      <data key="d10">1060131.653</data>
+      <data key="d11">1061471.546</data>
+    </node>
+    <node id="fix_227">
+      <data key="d6">fixation</data>
+      <data key="d7">1329.28</data>
+      <data key="d8">658.5</data>
+      <data key="d9">175.9660000000149</data>
+      <data key="d10">1061499.55</data>
+      <data key="d11">1061671.517</data>
+    </node>
+    <node id="fix_228">
+      <data key="d6">fixation</data>
+      <data key="d7">1379.29</data>
+      <data key="d8">658.5</data>
+      <data key="d9">411.8730000001378</data>
+      <data key="d10">1061711.508</data>
+      <data key="d11">1062119.383</data>
+    </node>
+    <node id="fix_229">
+      <data key="d6">fixation</data>
+      <data key="d7">1348.08</data>
+      <data key="d8">658.5</data>
+      <data key="d9">396.0349999999162</data>
+      <data key="d10">1062155.374</data>
+      <data key="d11">1062547.409</data>
+    </node>
+    <node id="fix_230">
+      <data key="d6">fixation</data>
+      <data key="d7">1391.5275</data>
+      <data key="d8">658.5</data>
+      <data key="d9">463.99599999981</data>
+      <data key="d10">1062587.404</data>
+      <data key="d11">1063047.4</data>
+    </node>
+    <node id="fix_231">
+      <data key="d6">fixation</data>
+      <data key="d7">373.9725</data>
+      <data key="d8">750.5</data>
+      <data key="d9">160.0429999998305</data>
+      <data key="d10">1063135.408</data>
+      <data key="d11">1063291.45</data>
+    </node>
+    <node id="fix_232">
+      <data key="d6">fixation</data>
+      <data key="d7">301.45</data>
+      <data key="d8">750.5</data>
+      <data key="d9">883.841999999946</data>
+      <data key="d10">1063331.46</data>
+      <data key="d11">1064211.302</data>
+    </node>
+    <node id="fix_233">
+      <data key="d6">fixation</data>
+      <data key="d7">358.06</data>
+      <data key="d8">750.5</data>
+      <data key="d9">139.9890000000596</data>
+      <data key="d10">1064247.301</data>
+      <data key="d11">1064383.291</data>
+    </node>
+    <node id="fix_234">
+      <data key="d6">fixation</data>
+      <data key="d7">390.435</data>
+      <data key="d8">750.5</data>
+      <data key="d9">239.971000000136</data>
+      <data key="d10">1064435.281</data>
+      <data key="d11">1064671.253</data>
+    </node>
+    <node id="fix_235">
+      <data key="d6">fixation</data>
+      <data key="d7">333.7875</data>
+      <data key="d8">750.5</data>
+      <data key="d9">71.88299999991432</data>
+      <data key="d10">1064803.168</data>
+      <data key="d11">1064871.058</data>
+    </node>
+    <node id="fix_236">
+      <data key="d6">fixation</data>
+      <data key="d7">366.955</data>
+      <data key="d8">750.5</data>
+      <data key="d9">200.15500000002797</data>
+      <data key="d10">1064910.993</data>
+      <data key="d11">1065107.142</data>
+    </node>
+    <node id="fix_237">
+      <data key="d6">fixation</data>
+      <data key="d7">409.2875</data>
+      <data key="d8">750.5</data>
+      <data key="d9">176.00900000007823</data>
+      <data key="d10">1065119.159</data>
+      <data key="d11">1065291.169</data>
+    </node>
+    <node id="fix_238">
+      <data key="d6">fixation</data>
+      <data key="d7">474.8175</data>
+      <data key="d8">750.5</data>
+      <data key="d9">775.974000000162</data>
+      <data key="d10">1065323.163</data>
+      <data key="d11">1066095.137</data>
+    </node>
+    <node id="fix_239">
+      <data key="d6">fixation</data>
+      <data key="d7">510.385</data>
+      <data key="d8">750.5</data>
+      <data key="d9">499.8680000000168</data>
+      <data key="d10">1066119.136</data>
+      <data key="d11">1066615.003</data>
+    </node>
+    <node id="fix_240">
+      <data key="d6">fixation</data>
+      <data key="d7">480.0725</data>
+      <data key="d8">750.5</data>
+      <data key="d9">576.0140000001993</data>
+      <data key="d10">1066623.005</data>
+      <data key="d11">1067195.019</data>
+    </node>
+    <node id="fix_241">
+      <data key="d6">fixation</data>
+      <data key="d7">520.72</data>
+      <data key="d8">750.5</data>
+      <data key="d9">1691.873999999836</data>
+      <data key="d10">1067227.016</data>
+      <data key="d11">1068914.891</data>
+    </node>
+    <node id="fix_242">
+      <data key="d6">fixation</data>
+      <data key="d7">579.8399999999999</data>
+      <data key="d8">750.5</data>
+      <data key="d9">107.89599999994972</data>
+      <data key="d10">1069106.806</data>
+      <data key="d11">1069210.706</data>
+    </node>
+    <node id="fix_243">
+      <data key="d6">fixation</data>
+      <data key="d7">586.655</data>
+      <data key="d8">750.5</data>
+      <data key="d9">127.9660000000149</data>
+      <data key="d10">1069222.694</data>
+      <data key="d11">1069346.658</data>
+    </node>
+    <node id="fix_244">
+      <data key="d6">fixation</data>
+      <data key="d7">554.4549999999999</data>
+      <data key="d8">750.5</data>
+      <data key="d9">288.08499999996275</data>
+      <data key="d10">1069362.664</data>
+      <data key="d11">1069646.749</data>
+    </node>
+    <node id="fix_245">
+      <data key="d6">fixation</data>
+      <data key="d7">627.7900000000001</data>
+      <data key="d8">750.5</data>
+      <data key="d9">384.0050000001211</data>
+      <data key="d10">1069682.751</data>
+      <data key="d11">1070062.756</data>
+    </node>
+    <node id="fix_246">
+      <data key="d6">fixation</data>
+      <data key="d7">570.0225</data>
+      <data key="d8">750.5</data>
+      <data key="d9">296.0079999999143</data>
+      <data key="d10">1070094.757</data>
+      <data key="d11">1070386.764</data>
+    </node>
+    <node id="fix_247">
+      <data key="d6">fixation</data>
+      <data key="d7">702.81</data>
+      <data key="d8">750.5</data>
+      <data key="d9">707.7800000000279</data>
+      <data key="d10">1070422.769</data>
+      <data key="d11">1071126.549</data>
+    </node>
+    <node id="fix_248">
+      <data key="d6">fixation</data>
+      <data key="d7">792.98</data>
+      <data key="d8">750.5</data>
+      <data key="d9">168.06899999990128</data>
+      <data key="d10">1071158.556</data>
+      <data key="d11">1071322.622</data>
+    </node>
+    <node id="fix_249">
+      <data key="d6">fixation</data>
+      <data key="d7">845.065</data>
+      <data key="d8">750.5</data>
+      <data key="d9">551.9950000001118</data>
+      <data key="d10">1071338.633</data>
+      <data key="d11">1071886.628</data>
+    </node>
+    <node id="fix_250">
+      <data key="d6">fixation</data>
+      <data key="d7">883.47</data>
+      <data key="d8">750.5</data>
+      <data key="d9">139.9440000001341</data>
+      <data key="d10">1071910.63</data>
+      <data key="d11">1072046.576</data>
+    </node>
+    <node id="fix_251">
+      <data key="d6">fixation</data>
+      <data key="d7">934.635</data>
+      <data key="d8">750.5</data>
+      <data key="d9">619.8630000001285</data>
+      <data key="d10">1072070.562</data>
+      <data key="d11">1072686.427</data>
+    </node>
+    <node id="fix_252">
+      <data key="d6">fixation</data>
+      <data key="d7">990.02</data>
+      <data key="d8">750.5</data>
+      <data key="d9">480.1119999999646</data>
+      <data key="d10">1072710.413</data>
+      <data key="d11">1073186.524</data>
+    </node>
+    <node id="fix_253">
+      <data key="d6">fixation</data>
+      <data key="d7">1033.535</data>
+      <data key="d8">750.5</data>
+      <data key="d9">659.8280000002123</data>
+      <data key="d10">1073210.532</data>
+      <data key="d11">1073866.36</data>
+    </node>
+    <node id="fix_254">
+      <data key="d6">fixation</data>
+      <data key="d7">1067.3325</data>
+      <data key="d8">750.5</data>
+      <data key="d9">280.04099999996834</data>
+      <data key="d10">1073890.359</data>
+      <data key="d11">1074166.401</data>
+    </node>
+    <node id="fix_255">
+      <data key="d6">fixation</data>
+      <data key="d7">1042.76</data>
+      <data key="d8">750.5</data>
+      <data key="d9">787.9409999998752</data>
+      <data key="d10">1074202.391</data>
+      <data key="d11">1074986.339</data>
+    </node>
+    <node id="fix_256">
+      <data key="d6">fixation</data>
+      <data key="d7">1009.2075</data>
+      <data key="d8">750.5</data>
+      <data key="d9">511.9450000000652</data>
+      <data key="d10">1075018.284</data>
+      <data key="d11">1075526.229</data>
+    </node>
+    <node id="fix_257">
+      <data key="d6">fixation</data>
+      <data key="d7">1062.555</data>
+      <data key="d8">750.5</data>
+      <data key="d9">839.9629999999888</data>
+      <data key="d10">1075550.232</data>
+      <data key="d11">1076386.197</data>
+    </node>
+    <node id="fix_258">
+      <data key="d6">fixation</data>
+      <data key="d7">1094.655</data>
+      <data key="d8">750.5</data>
+      <data key="d9">331.9399999999441</data>
+      <data key="d10">1076418.164</data>
+      <data key="d11">1076746.103</data>
+    </node>
+    <node id="fix_259">
+      <data key="d6">fixation</data>
+      <data key="d7">1169.42</data>
+      <data key="d8">750.5</data>
+      <data key="d9">428.0280000001658</data>
+      <data key="d10">1076778.106</data>
+      <data key="d11">1077202.134</data>
+    </node>
+    <node id="fix_260">
+      <data key="d6">fixation</data>
+      <data key="d7">1224.8825</data>
+      <data key="d8">750.5</data>
+      <data key="d9">279.8869999998715</data>
+      <data key="d10">1077230.111</data>
+      <data key="d11">1077505.995</data>
+    </node>
+    <node id="fix_261">
+      <data key="d6">fixation</data>
+      <data key="d7">1153.5125</data>
+      <data key="d8">750.5</data>
+      <data key="d9">495.8959999999497</data>
+      <data key="d10">1077554.027</data>
+      <data key="d11">1078045.922</data>
+    </node>
+    <node id="fix_262">
+      <data key="d6">fixation</data>
+      <data key="d7">1220.94</data>
+      <data key="d8">750.5</data>
+      <data key="d9">236.0840000000317</data>
+      <data key="d10">1078073.925</data>
+      <data key="d11">1078306.007</data>
+    </node>
+    <node id="fix_263">
+      <data key="d6">fixation</data>
+      <data key="d7">1157.6825</data>
+      <data key="d8">750.5</data>
+      <data key="d9">232.06000000005588</data>
+      <data key="d10">1078334.023</data>
+      <data key="d11">1078562.086</data>
+    </node>
+    <node id="fix_264">
+      <data key="d6">fixation</data>
+      <data key="d7">1210.28</data>
+      <data key="d8">750.5</data>
+      <data key="d9">507.91500000003725</data>
+      <data key="d10">1078582.072</data>
+      <data key="d11">1079085.987</data>
+    </node>
+    <node id="fix_265">
+      <data key="d6">fixation</data>
+      <data key="d7">1277.9074999999998</data>
+      <data key="d8">750.5</data>
+      <data key="d9">223.87800000002608</data>
+      <data key="d10">1079109.987</data>
+      <data key="d11">1079329.871</data>
+    </node>
+    <node id="fix_266">
+      <data key="d6">fixation</data>
+      <data key="d7">1306.955</data>
+      <data key="d8">750.5</data>
+      <data key="d9">376.1230000001378</data>
+      <data key="d10">1079601.727</data>
+      <data key="d11">1079973.85</data>
+    </node>
+    <node id="fix_267">
+      <data key="d6">fixation</data>
+      <data key="d7">1329.2875</data>
+      <data key="d8">750.5</data>
+      <data key="d9">576.0190000000875</data>
+      <data key="d10">1080005.855</data>
+      <data key="d11">1080577.873</data>
+    </node>
+    <node id="fix_268">
+      <data key="d6">fixation</data>
+      <data key="d7">1309.435</data>
+      <data key="d8">750.5</data>
+      <data key="d9">147.87300000013784</data>
+      <data key="d10">1080841.727</data>
+      <data key="d11">1080985.601</data>
+    </node>
+    <node id="fix_269">
+      <data key="d6">fixation</data>
+      <data key="d7">1352.1675</data>
+      <data key="d8">750.5</data>
+      <data key="d9">87.98199999984354</data>
+      <data key="d10">1081001.597</data>
+      <data key="d11">1081085.58</data>
+    </node>
+    <node id="fix_270">
+      <data key="d6">fixation</data>
+      <data key="d7">1529.19</data>
+      <data key="d8">750.5</data>
+      <data key="d9">556.1369999998715</data>
+      <data key="d10">1081121.597</data>
+      <data key="d11">1081673.734</data>
+    </node>
+    <edge source="fix_1" target="fix_9">
+      <data key="d12">saccade</data>
+      <data key="d13">21.94001880126813</data>
+      <data key="d14">24.008000000030734</data>
+      <data key="d15">707.0</data>
+      <data key="d16">192.155</data>
+      <data key="d17">728.78</data>
+      <data key="d18">194.8</data>
+    </edge>
+    <edge source="fix_2" target="fix_4">
+      <data key="d12">saccade</data>
+      <data key="d13">86.26291106263456</data>
+      <data key="d14">44.0010000000475</data>
+      <data key="d15">462.34</data>
+      <data key="d16">212.76</data>
+      <data key="d17">376.275</data>
+      <data key="d18">206.92</data>
+    </edge>
+    <edge source="fix_3" target="fix_4">
+      <data key="d12">saccade</data>
+      <data key="d13">79.7253919714416</data>
+      <data key="d14">36.012999999918975</data>
+      <data key="d15">326.255</data>
+      <data key="d16">199.51</data>
+      <data key="d17">405.98</data>
+      <data key="d18">199.26</data>
+    </edge>
+    <edge source="fix_4" target="fix_5">
+      <data key="d12">saccade</data>
+      <data key="d13">58.84571458483621</data>
+      <data key="d14">39.9660000000149</data>
+      <data key="d15">417.7</data>
+      <data key="d16">169.82999999999998</data>
+      <data key="d17">476.215</data>
+      <data key="d18">176.06</data>
+    </edge>
+    <edge source="fix_5" target="fix_6">
+      <data key="d12">saccade</data>
+      <data key="d13">83.00978556772691</data>
+      <data key="d14">36.00300000002608</data>
+      <data key="d15">476.0</data>
+      <data key="d16">183.05</data>
+      <data key="d17">557.61</data>
+      <data key="d18">167.87</data>
+    </edge>
+    <edge source="fix_6" target="fix_7">
+      <data key="d12">saccade</data>
+      <data key="d13">73.8476873368422</data>
+      <data key="d14">44.02500000002328</data>
+      <data key="d15">552.0</data>
+      <data key="d16">166.60000000000002</data>
+      <data key="d17">625.845</data>
+      <data key="d18">165.97</data>
+    </edge>
+    <edge source="fix_7" target="fix_8">
+      <data key="d12">saccade</data>
+      <data key="d13">56.1924701361312</data>
+      <data key="d14">39.98999999999069</data>
+      <data key="d15">633.34</data>
+      <data key="d16">172.825</data>
+      <data key="d17">689.5</data>
+      <data key="d18">170.91500000000002</data>
+    </edge>
+    <edge source="fix_9" target="fix_10">
+      <data key="d12">saccade</data>
+      <data key="d13">60.55844325938368</data>
+      <data key="d14">32.0</data>
+      <data key="d15">740.73</data>
+      <data key="d16">177.075</data>
+      <data key="d17">801.175</data>
+      <data key="d18">173.37</data>
+    </edge>
+    <edge source="fix_10" target="fix_11">
+      <data key="d12">saccade</data>
+      <data key="d13">15.702268944327685</data>
+      <data key="d14">36.00599999993574</data>
+      <data key="d15">808.725</data>
+      <data key="d16">177.155</data>
+      <data key="d17">795.6300000000001</data>
+      <data key="d18">168.49</data>
+    </edge>
+    <edge source="fix_11" target="fix_12">
+      <data key="d12">saccade</data>
+      <data key="d13">82.54746331656723</data>
+      <data key="d14">72.00500000000466</data>
+      <data key="d15">793.4849999999999</data>
+      <data key="d16">170.42000000000002</data>
+      <data key="d17">876.025</data>
+      <data key="d18">171.53</data>
+    </edge>
+    <edge source="fix_12" target="fix_11">
+      <data key="d12">saccade</data>
+      <data key="d13">79.12536287436541</data>
+      <data key="d14">55.99900000006892</data>
+      <data key="d15">867.675</data>
+      <data key="d16">175.685</data>
+      <data key="d17">788.8299999999999</data>
+      <data key="d18">169.03</data>
+    </edge>
+    <edge source="fix_13" target="fix_12">
+      <data key="d12">saccade</data>
+      <data key="d13">100.4827748920182</data>
+      <data key="d14">35.98499999998603</data>
+      <data key="d15">781.4449999999999</data>
+      <data key="d16">190.21</data>
+      <data key="d17">881.55</data>
+      <data key="d18">181.505</data>
+    </edge>
+    <edge source="fix_14" target="fix_15">
+      <data key="d12">saccade</data>
+      <data key="d13">29.4395554484099</data>
+      <data key="d14">28.0</data>
+      <data key="d15">888.395</data>
+      <data key="d16">178.405</data>
+      <data key="d17">859.915</data>
+      <data key="d18">185.86</data>
+    </edge>
+    <edge source="fix_15" target="fix_16">
+      <data key="d12">saccade</data>
+      <data key="d13">111.9860345087726</data>
+      <data key="d14">23.979999999981374</data>
+      <data key="d15">855.02</data>
+      <data key="d16">180.24</data>
+      <data key="d17">966.99</data>
+      <data key="d18">178.345</data>
+    </edge>
+    <edge source="fix_16" target="fix_17">
+      <data key="d12">saccade</data>
+      <data key="d13">82.40794652216499</data>
+      <data key="d14">144.02700000000186</data>
+      <data key="d15">980.705</data>
+      <data key="d16">173.77</data>
+      <data key="d17">1062.8</data>
+      <data key="d18">166.595</data>
+    </edge>
+    <edge source="fix_17" target="fix_18">
+      <data key="d12">saccade</data>
+      <data key="d13">26.410716101613048</data>
+      <data key="d14">32.0010000000475</data>
+      <data key="d15">1059.065</data>
+      <data key="d16">169.425</data>
+      <data key="d17">1036.135</data>
+      <data key="d18">182.53</data>
+    </edge>
+    <edge source="fix_18" target="fix_19">
+      <data key="d12">saccade</data>
+      <data key="d13">50.06915242941517</data>
+      <data key="d14">40.0</data>
+      <data key="d15">1023.225</data>
+      <data key="d16">188.75</data>
+      <data key="d17">1072.98</data>
+      <data key="d18">183.15</data>
+    </edge>
+    <edge source="fix_19" target="fix_20">
+      <data key="d12">saccade</data>
+      <data key="d13">55.93786284798512</data>
+      <data key="d14">35.99499999999534</data>
+      <data key="d15">1088.26</data>
+      <data key="d16">180.01999999999998</data>
+      <data key="d17">1144.07</data>
+      <data key="d18">176.24</data>
+    </edge>
+    <edge source="fix_20" target="fix_21">
+      <data key="d12">saccade</data>
+      <data key="d13">29.37672973630662</data>
+      <data key="d14">27.99900000006892</data>
+      <data key="d15">1134.21</data>
+      <data key="d16">167.89999999999998</data>
+      <data key="d17">1163.555</data>
+      <data key="d18">169.265</data>
+    </edge>
+    <edge source="fix_21" target="fix_24">
+      <data key="d12">saccade</data>
+      <data key="d13">46.35679373080052</data>
+      <data key="d14">27.989999999990687</data>
+      <data key="d15">1164.73</data>
+      <data key="d16">177.18</data>
+      <data key="d17">1210.265</data>
+      <data key="d18">185.87</data>
+    </edge>
+    <edge source="fix_22" target="fix_21">
+      <data key="d12">saccade</data>
+      <data key="d13">46.51670882596929</data>
+      <data key="d14">24.00199999997858</data>
+      <data key="d15">1110.245</data>
+      <data key="d16">173.59500000000003</data>
+      <data key="d17">1156.135</data>
+      <data key="d18">165.985</data>
+    </edge>
+    <edge source="fix_23" target="fix_22">
+      <data key="d12">saccade</data>
+      <data key="d13">49.03795596270303</data>
+      <data key="d14">75.99499999999534</data>
+      <data key="d15">1170.5</data>
+      <data key="d16">161.75</data>
+      <data key="d17">1122.27</data>
+      <data key="d18">170.615</data>
+    </edge>
+    <edge source="fix_25" target="fix_26">
+      <data key="d12">saccade</data>
+      <data key="d13">35.836329332117906</data>
+      <data key="d14">20.0</data>
+      <data key="d15">1266.6550000000002</data>
+      <data key="d16">149.27</data>
+      <data key="d17">1231.375</data>
+      <data key="d18">155.56</data>
+    </edge>
+    <edge source="fix_26" target="fix_25">
+      <data key="d12">saccade</data>
+      <data key="d13">37.612939262971686</data>
+      <data key="d14">23.99800000002142</data>
+      <data key="d15">1226.33</data>
+      <data key="d16">167.655</data>
+      <data key="d17">1263.37</data>
+      <data key="d18">161.115</data>
+    </edge>
+    <edge source="fix_26" target="fix_29">
+      <data key="d12">saccade</data>
+      <data key="d13">119.96794082170445</data>
+      <data key="d14">28.009999999892894</data>
+      <data key="d15">1235.5700000000002</data>
+      <data key="d16">158.76999999999998</data>
+      <data key="d17">1355.535</data>
+      <data key="d18">159.61</data>
+    </edge>
+    <edge source="fix_28" target="fix_28">
+      <data key="d12">saccade</data>
+      <data key="d13">5.364568948200719</data>
+      <data key="d14">159.98200000007637</data>
+      <data key="d15">1370.0</data>
+      <data key="d16">152.73000000000002</data>
+      <data key="d17">1373.35</data>
+      <data key="d18">156.92000000000002</data>
+    </edge>
+    <edge source="fix_30" target="fix_31">
+      <data key="d12">saccade</data>
+      <data key="d13">60.36842407252335</data>
+      <data key="d14">27.959000000031665</data>
+      <data key="d15">1274.015</data>
+      <data key="d16">180.975</data>
+      <data key="d17">1332.23</data>
+      <data key="d18">196.955</data>
+    </edge>
+    <edge source="fix_30" target="fix_69">
+      <data key="d12">saccade</data>
+      <data key="d13">13.754435648182744</data>
+      <data key="d14">23.99500000011176</data>
+      <data key="d15">1280.125</data>
+      <data key="d16">237.49</data>
+      <data key="d17">1272.385</data>
+      <data key="d18">248.86</data>
+    </edge>
+    <edge source="fix_31" target="fix_30">
+      <data key="d12">saccade</data>
+      <data key="d13">68.1561985442263</data>
+      <data key="d14">56.008000000030734</data>
+      <data key="d15">1346.72</data>
+      <data key="d16">180.815</data>
+      <data key="d17">1279.17</data>
+      <data key="d18">171.745</data>
+    </edge>
+    <edge source="fix_31" target="fix_32">
+      <data key="d12">saccade</data>
+      <data key="d13">767.2013466163886</data>
+      <data key="d14">68.07700000004843</data>
+      <data key="d15">1330.045</data>
+      <data key="d16">210.605</data>
+      <data key="d17">566.72</data>
+      <data key="d18">287.63</data>
+    </edge>
+    <edge source="fix_32" target="fix_33">
+      <data key="d12">saccade</data>
+      <data key="d13">201.0600286605968</data>
+      <data key="d14">35.98300000000745</data>
+      <data key="d15">555.38</data>
+      <data key="d16">292.81</data>
+      <data key="d17">354.685</data>
+      <data key="d18">304.92</data>
+    </edge>
+    <edge source="fix_33" target="fix_34">
+      <data key="d12">saccade</data>
+      <data key="d13">72.65581910624913</data>
+      <data key="d14">56.01000000000931</data>
+      <data key="d15">347.1</data>
+      <data key="d16">287.66</data>
+      <data key="d17">419.755</data>
+      <data key="d18">287.315</data>
+    </edge>
+    <edge source="fix_34" target="fix_35">
+      <data key="d12">saccade</data>
+      <data key="d13">18.89527586461757</data>
+      <data key="d14">47.993999999947846</data>
+      <data key="d15">420.275</data>
+      <data key="d16">287.05</data>
+      <data key="d17">401.51</data>
+      <data key="d18">284.83500000000004</data>
+    </edge>
+    <edge source="fix_35" target="fix_36">
+      <data key="d12">saccade</data>
+      <data key="d13">51.22841521070123</data>
+      <data key="d14">27.94799999997485</data>
+      <data key="d15">392.265</data>
+      <data key="d16">270.89</data>
+      <data key="d17">443.46</data>
+      <data key="d18">269.04</data>
+    </edge>
+    <edge source="fix_36" target="fix_37">
+      <data key="d12">saccade</data>
+      <data key="d13">65.95999772589443</data>
+      <data key="d14">48.05999999993946</data>
+      <data key="d15">449.8</data>
+      <data key="d16">276.14</data>
+      <data key="d17">515.38</data>
+      <data key="d18">269.07</data>
+    </edge>
+    <edge source="fix_37" target="fix_38">
+      <data key="d12">saccade</data>
+      <data key="d13">26.884124032595835</data>
+      <data key="d14">31.96500000008382</data>
+      <data key="d15">503.4450000000001</data>
+      <data key="d16">277.09</data>
+      <data key="d17">530.255</data>
+      <data key="d18">275.095</data>
+    </edge>
+    <edge source="fix_37" target="fix_73">
+      <data key="d12">saccade</data>
+      <data key="d13">169.2644122371859</data>
+      <data key="d14">59.9989999999525</data>
+      <data key="d15">519.745</data>
+      <data key="d16">326.47</data>
+      <data key="d17">359.06</data>
+      <data key="d18">379.675</data>
+    </edge>
+    <edge source="fix_38" target="fix_39">
+      <data key="d12">saccade</data>
+      <data key="d13">69.51737354791237</data>
+      <data key="d14">48.08100000000559</data>
+      <data key="d15">544.7</data>
+      <data key="d16">266.58500000000004</data>
+      <data key="d17">614.06</data>
+      <data key="d18">261.91</data>
+    </edge>
+    <edge source="fix_39" target="fix_40">
+      <data key="d12">saccade</data>
+      <data key="d13">28.878795421554496</data>
+      <data key="d14">79.98999999999069</data>
+      <data key="d15">623.78</data>
+      <data key="d16">254.38</data>
+      <data key="d17">595.095</data>
+      <data key="d18">257.72</data>
+    </edge>
+    <edge source="fix_40" target="fix_41">
+      <data key="d12">saccade</data>
+      <data key="d13">83.66471777278628</data>
+      <data key="d14">51.93299999996088</data>
+      <data key="d15">590.7650000000001</data>
+      <data key="d16">269.145</data>
+      <data key="d17">674.395</data>
+      <data key="d18">266.735</data>
+    </edge>
+    <edge source="fix_41" target="fix_42">
+      <data key="d12">saccade</data>
+      <data key="d13">18.74690641145899</data>
+      <data key="d14">40.01000000000931</data>
+      <data key="d15">666.7850000000001</data>
+      <data key="d16">269.89</data>
+      <data key="d17">649.595</data>
+      <data key="d18">277.37</data>
+    </edge>
+    <edge source="fix_42" target="fix_43">
+      <data key="d12">saccade</data>
+      <data key="d13">82.86172291836554</data>
+      <data key="d14">36.0010000000475</data>
+      <data key="d15">652.575</data>
+      <data key="d16">294.27</data>
+      <data key="d17">735.165</data>
+      <data key="d18">287.565</data>
+    </edge>
+    <edge source="fix_43" target="fix_53">
+      <data key="d12">saccade</data>
+      <data key="d13">59.18879982733217</data>
+      <data key="d14">32.0</data>
+      <data key="d15">746.845</data>
+      <data key="d16">282.68</data>
+      <data key="d17">806.0</data>
+      <data key="d18">280.68</data>
+    </edge>
+    <edge source="fix_47" target="fix_50">
+      <data key="d12">saccade</data>
+      <data key="d13">68.83166658595448</data>
+      <data key="d14">28.00099999993108</data>
+      <data key="d15">938.195</data>
+      <data key="d16">287.105</data>
+      <data key="d17">1005.785</data>
+      <data key="d18">274.09000000000003</data>
+    </edge>
+    <edge source="fix_47" target="fix_58">
+      <data key="d12">saccade</data>
+      <data key="d13">118.06004923343036</data>
+      <data key="d14">36.01800000004005</data>
+      <data key="d15">936.675</data>
+      <data key="d16">252.18</data>
+      <data key="d17">1054.675</data>
+      <data key="d18">255.945</data>
+    </edge>
+    <edge source="fix_49" target="fix_48">
+      <data key="d12">saccade</data>
+      <data key="d13">43.89094354191996</data>
+      <data key="d14">36.0</data>
+      <data key="d15">1060.155</data>
+      <data key="d16">284.265</data>
+      <data key="d17">1018.35</data>
+      <data key="d18">270.895</data>
+    </edge>
+    <edge source="fix_50" target="fix_51">
+      <data key="d12">saccade</data>
+      <data key="d13">78.85715963056253</data>
+      <data key="d14">31.994999999995343</data>
+      <data key="d15">1012.085</data>
+      <data key="d16">277.34000000000003</data>
+      <data key="d17">933.245</data>
+      <data key="d18">278.985</data>
+    </edge>
+    <edge source="fix_52" target="fix_47">
+      <data key="d12">saccade</data>
+      <data key="d13">61.19522938922603</data>
+      <data key="d14">155.99900000006892</data>
+      <data key="d15">884.8050000000001</data>
+      <data key="d16">268.58</data>
+      <data key="d17">945.995</data>
+      <data key="d18">267.78</data>
+    </edge>
+    <edge source="fix_52" target="fix_53">
+      <data key="d12">saccade</data>
+      <data key="d13">77.14500583317106</data>
+      <data key="d14">32.03800000005867</data>
+      <data key="d15">888.275</data>
+      <data key="d16">291.445</data>
+      <data key="d17">811.13</data>
+      <data key="d18">291.415</data>
+    </edge>
+    <edge source="fix_53" target="fix_54">
+      <data key="d12">saccade</data>
+      <data key="d13">28.75106693672428</data>
+      <data key="d14">24.0</data>
+      <data key="d15">812.575</data>
+      <data key="d16">267.845</data>
+      <data key="d17">840.95</data>
+      <data key="d18">263.21000000000004</data>
+    </edge>
+    <edge source="fix_54" target="fix_45">
+      <data key="d12">saccade</data>
+      <data key="d13">63.79860068998371</data>
+      <data key="d14">27.991999999969263</data>
+      <data key="d15">839.0</data>
+      <data key="d16">265.805</data>
+      <data key="d17">902.715</data>
+      <data key="d18">269.07</data>
+    </edge>
+    <edge source="fix_54" target="fix_55">
+      <data key="d12">saccade</data>
+      <data key="d13">63.87362679541534</data>
+      <data key="d14">32.00199999997858</data>
+      <data key="d15">848.72</data>
+      <data key="d16">274.78</data>
+      <data key="d17">912.21</data>
+      <data key="d18">267.79</data>
+    </edge>
+    <edge source="fix_55" target="fix_47">
+      <data key="d12">saccade</data>
+      <data key="d13">32.434171023783</data>
+      <data key="d14">23.993000000016764</data>
+      <data key="d15">912.495</data>
+      <data key="d16">242.545</data>
+      <data key="d17">944.91</data>
+      <data key="d18">241.43</data>
+    </edge>
+    <edge source="fix_56" target="fix_56">
+      <data key="d12">saccade</data>
+      <data key="d13">2.0876901111036505</data>
+      <data key="d14">7.994000000064261</data>
+      <data key="d15">953.185</data>
+      <data key="d16">261.645</data>
+      <data key="d17">952.07</data>
+      <data key="d18">263.41</data>
+    </edge>
+    <edge source="fix_56" target="fix_57">
+      <data key="d12">saccade</data>
+      <data key="d13">18.0461103842352</data>
+      <data key="d14">39.96200000005774</data>
+      <data key="d15">952.95</data>
+      <data key="d16">248.575</data>
+      <data key="d17">935.0</data>
+      <data key="d18">246.715</data>
+    </edge>
+    <edge source="fix_57" target="fix_45">
+      <data key="d12">saccade</data>
+      <data key="d13">42.02534265178574</data>
+      <data key="d14">23.99299999990035</data>
+      <data key="d15">934.74</data>
+      <data key="d16">285.2</data>
+      <data key="d17">892.885</data>
+      <data key="d18">288.98</data>
+    </edge>
+    <edge source="fix_58" target="fix_59">
+      <data key="d12">saccade</data>
+      <data key="d13">14.63180781721805</data>
+      <data key="d14">15.996999999973925</data>
+      <data key="d15">1049.36</data>
+      <data key="d16">271.87</data>
+      <data key="d17">1034.73</data>
+      <data key="d18">271.64</data>
+    </edge>
+    <edge source="fix_59" target="fix_58">
+      <data key="d12">saccade</data>
+      <data key="d13">33.09203265138</data>
+      <data key="d14">27.99299999990035</data>
+      <data key="d15">1020.3</data>
+      <data key="d16">272.42499999999995</data>
+      <data key="d17">1051.94</data>
+      <data key="d18">282.12</data>
+    </edge>
+    <edge source="fix_59" target="fix_60">
+      <data key="d12">saccade</data>
+      <data key="d13">64.74352419354389</data>
+      <data key="d14">32.00199999997858</data>
+      <data key="d15">1019.32</data>
+      <data key="d16">271.075</data>
+      <data key="d17">1083.79</data>
+      <data key="d18">277.02</data>
+    </edge>
+    <edge source="fix_60" target="fix_65">
+      <data key="d12">saccade</data>
+      <data key="d13">45.83125052843297</data>
+      <data key="d14">23.949999999953437</data>
+      <data key="d15">1106.94</data>
+      <data key="d16">274.47</data>
+      <data key="d17">1152.715</data>
+      <data key="d18">272.2</data>
+    </edge>
+    <edge source="fix_62" target="fix_63">
+      <data key="d12">saccade</data>
+      <data key="d13">98.27760439184514</data>
+      <data key="d14">59.96299999998882</data>
+      <data key="d15">1135.33</data>
+      <data key="d16">279.45</data>
+      <data key="d17">1232.46</data>
+      <data key="d18">264.475</data>
+    </edge>
+    <edge source="fix_63" target="fix_66">
+      <data key="d12">saccade</data>
+      <data key="d13">25.88637672599222</data>
+      <data key="d14">23.998999999952503</data>
+      <data key="d15">1240.74</data>
+      <data key="d16">265.06</data>
+      <data key="d17">1215.0700000000002</data>
+      <data key="d18">261.72</data>
+    </edge>
+    <edge source="fix_64" target="fix_61">
+      <data key="d12">saccade</data>
+      <data key="d13">28.760940527041548</data>
+      <data key="d14">24.001000000047497</data>
+      <data key="d15">1191.8000000000002</data>
+      <data key="d16">280.415</data>
+      <data key="d17">1166.4899999999998</data>
+      <data key="d18">266.755</data>
+    </edge>
+    <edge source="fix_65" target="fix_62">
+      <data key="d12">saccade</data>
+      <data key="d13">20.242631375391905</data>
+      <data key="d14">28.020000000018623</data>
+      <data key="d15">1161.31</data>
+      <data key="d16">284.535</data>
+      <data key="d17">1141.08</data>
+      <data key="d18">285.25</data>
+    </edge>
+    <edge source="fix_65" target="fix_66">
+      <data key="d12">saccade</data>
+      <data key="d13">58.562020542327545</data>
+      <data key="d14">23.97100000001956</data>
+      <data key="d15">1162.98</data>
+      <data key="d16">266.095</data>
+      <data key="d17">1221.415</data>
+      <data key="d18">269.95</data>
+    </edge>
+    <edge source="fix_66" target="fix_69">
+      <data key="d12">saccade</data>
+      <data key="d13">52.339756399891655</data>
+      <data key="d14">56.03899999998976</data>
+      <data key="d15">1226.76</data>
+      <data key="d16">281.655</data>
+      <data key="d17">1276.51</data>
+      <data key="d18">265.395</data>
+    </edge>
+    <edge source="fix_67" target="fix_70">
+      <data key="d12">saccade</data>
+      <data key="d13">80.22888071012844</data>
+      <data key="d14">32.01399999996647</data>
+      <data key="d15">1266.885</data>
+      <data key="d16">248.79</data>
+      <data key="d17">1346.755</data>
+      <data key="d18">256.37</data>
+    </edge>
+    <edge source="fix_68" target="fix_30">
+      <data key="d12">saccade</data>
+      <data key="d13">40.98005185453035</data>
+      <data key="d14">159.9759999999078</data>
+      <data key="d15">1279.295</data>
+      <data key="d16">272.555</data>
+      <data key="d17">1288.62</data>
+      <data key="d18">232.65</data>
+    </edge>
+    <edge source="fix_70" target="fix_71">
+      <data key="d12">saccade</data>
+      <data key="d13">55.638484208324975</data>
+      <data key="d14">24.0</data>
+      <data key="d15">1345.57</data>
+      <data key="d16">249.455</data>
+      <data key="d17">1401.1750000000002</data>
+      <data key="d18">251.385</data>
+    </edge>
+    <edge source="fix_71" target="fix_38">
+      <data key="d12">saccade</data>
+      <data key="d13">872.9236132818265</data>
+      <data key="d14">107.99699999997392</data>
+      <data key="d15">1400.225</data>
+      <data key="d16">258.51</data>
+      <data key="d17">529.37</data>
+      <data key="d18">318.57</data>
+    </edge>
+    <edge source="fix_73" target="fix_76">
+      <data key="d12">saccade</data>
+      <data key="d13">18.61450576835176</data>
+      <data key="d14">24.002000000094995</data>
+      <data key="d15">352.475</data>
+      <data key="d16">373.965</data>
+      <data key="d17">334.135</data>
+      <data key="d18">377.15</data>
+    </edge>
+    <edge source="fix_75" target="fix_76">
+      <data key="d12">saccade</data>
+      <data key="d13">70.96538909919401</data>
+      <data key="d14">48.00500000000466</data>
+      <data key="d15">404.97</data>
+      <data key="d16">381.435</data>
+      <data key="d17">334.005</data>
+      <data key="d18">381.2</data>
+    </edge>
+    <edge source="fix_77" target="fix_78">
+      <data key="d12">saccade</data>
+      <data key="d13">87.5753248637994</data>
+      <data key="d14">68.01399999996647</data>
+      <data key="d15">308.44</data>
+      <data key="d16">369.955</data>
+      <data key="d17">395.935</data>
+      <data key="d18">366.205</data>
+    </edge>
+    <edge source="fix_77" target="fix_77">
+      <data key="d12">saccade</data>
+      <data key="d13">18.173585226916543</data>
+      <data key="d14">123.96899999992456</data>
+      <data key="d15">303.445</data>
+      <data key="d16">359.87</data>
+      <data key="d17">291.785</data>
+      <data key="d18">373.81</data>
+    </edge>
+    <edge source="fix_77" target="fix_73">
+      <data key="d12">saccade</data>
+      <data key="d13">44.95019605074046</data>
+      <data key="d14">24.00199999997858</data>
+      <data key="d15">314.275</data>
+      <data key="d16">368.255</data>
+      <data key="d17">359.105</data>
+      <data key="d18">364.97</data>
+    </edge>
+    <edge source="fix_78" target="fix_75">
+      <data key="d12">saccade</data>
+      <data key="d13">25.091613140649223</data>
+      <data key="d14">24.00399999995716</data>
+      <data key="d15">393.87</data>
+      <data key="d16">371.1</data>
+      <data key="d17">416.615</data>
+      <data key="d18">360.505</data>
+    </edge>
+    <edge source="fix_80" target="fix_83">
+      <data key="d12">saccade</data>
+      <data key="d13">20.273224336547973</data>
+      <data key="d14">19.98899999994319</data>
+      <data key="d15">462.635</data>
+      <data key="d16">370.145</data>
+      <data key="d17">481.79</data>
+      <data key="d18">376.785</data>
+    </edge>
+    <edge source="fix_82" target="fix_80">
+      <data key="d12">saccade</data>
+      <data key="d13">23.796836449410712</data>
+      <data key="d14">24.011999999987893</data>
+      <data key="d15">434.925</data>
+      <data key="d16">388.41</data>
+      <data key="d17">457.22</data>
+      <data key="d18">380.09</data>
+    </edge>
+    <edge source="fix_82" target="fix_83">
+      <data key="d12">saccade</data>
+      <data key="d13">38.44039541940225</data>
+      <data key="d14">24.00199999997858</data>
+      <data key="d15">441.11</data>
+      <data key="d16">385.335</data>
+      <data key="d17">479.35</data>
+      <data key="d18">381.415</data>
+    </edge>
+    <edge source="fix_83" target="fix_82">
+      <data key="d12">saccade</data>
+      <data key="d13">48.34529889244664</data>
+      <data key="d14">31.989999999990687</data>
+      <data key="d15">492.665</data>
+      <data key="d16">387.295</data>
+      <data key="d17">444.32</data>
+      <data key="d18">387.465</data>
+    </edge>
+    <edge source="fix_83" target="fix_84">
+      <data key="d12">saccade</data>
+      <data key="d13">72.04710976159973</data>
+      <data key="d14">23.98200000007637</data>
+      <data key="d15">481.78</data>
+      <data key="d16">368.905</data>
+      <data key="d17">553.78</data>
+      <data key="d18">366.3</data>
+    </edge>
+    <edge source="fix_84" target="fix_85">
+      <data key="d12">saccade</data>
+      <data key="d13">43.215243259757216</data>
+      <data key="d14">24.006000000052158</data>
+      <data key="d15">555.81</data>
+      <data key="d16">369.72</data>
+      <data key="d17">512.825</data>
+      <data key="d18">365.265</data>
+    </edge>
+    <edge source="fix_85" target="fix_86">
+      <data key="d12">saccade</data>
+      <data key="d13">87.98324059160359</data>
+      <data key="d14">44.00399999995716</data>
+      <data key="d15">510.47</data>
+      <data key="d16">378.44</data>
+      <data key="d17">597.095</data>
+      <data key="d18">363.04</data>
+    </edge>
+    <edge source="fix_86" target="fix_87">
+      <data key="d12">saccade</data>
+      <data key="d13">39.15089302940616</data>
+      <data key="d14">51.98599999991711</data>
+      <data key="d15">609.56</data>
+      <data key="d16">368.3</data>
+      <data key="d17">648.64</data>
+      <data key="d18">370.655</data>
+    </edge>
+    <edge source="fix_86" target="fix_117">
+      <data key="d12">saccade</data>
+      <data key="d13">251.7337293649781</data>
+      <data key="d14">103.97500000009312</data>
+      <data key="d15">591.7</data>
+      <data key="d16">409.85</data>
+      <data key="d17">342.02</data>
+      <data key="d18">441.94</data>
+    </edge>
+    <edge source="fix_87" target="fix_89">
+      <data key="d12">saccade</data>
+      <data key="d13">91.57033498901264</data>
+      <data key="d14">23.962000000057746</data>
+      <data key="d15">661.56</data>
+      <data key="d16">374.32</data>
+      <data key="d17">752.2149999999999</data>
+      <data key="d18">361.405</data>
+    </edge>
+    <edge source="fix_89" target="fix_90">
+      <data key="d12">saccade</data>
+      <data key="d13">33.29302366863063</data>
+      <data key="d14">36.010999999940395</data>
+      <data key="d15">753.2850000000001</data>
+      <data key="d16">369.94</data>
+      <data key="d17">786.3050000000001</data>
+      <data key="d18">365.685</data>
+    </edge>
+    <edge source="fix_90" target="fix_94">
+      <data key="d12">saccade</data>
+      <data key="d13">76.70026857840861</data>
+      <data key="d14">72.04500000004191</data>
+      <data key="d15">785.435</data>
+      <data key="d16">362.24</data>
+      <data key="d17">862.075</data>
+      <data key="d18">359.20000000000005</data>
+    </edge>
+    <edge source="fix_91" target="fix_91">
+      <data key="d12">saccade</data>
+      <data key="d13">15.420357486128482</data>
+      <data key="d14">167.79899999999907</data>
+      <data key="d15">770.9749999999999</data>
+      <data key="d16">372.91</data>
+      <data key="d17">770.87</data>
+      <data key="d18">357.49</data>
+    </edge>
+    <edge source="fix_91" target="fix_89">
+      <data key="d12">saccade</data>
+      <data key="d13">27.51436942762817</data>
+      <data key="d14">20.001000000047497</data>
+      <data key="d15">772.79</data>
+      <data key="d16">367.845</data>
+      <data key="d17">745.54</data>
+      <data key="d18">364.04</data>
+    </edge>
+    <edge source="fix_92" target="fix_5">
+      <data key="d12">saccade</data>
+      <data key="d13">263.6779801196907</data>
+      <data key="d14">44.00400000007357</data>
+      <data key="d15">694.02</data>
+      <data key="d16">375.765</data>
+      <data key="d17">480.16</data>
+      <data key="d18">221.525</data>
+    </edge>
+    <edge source="fix_92" target="fix_89">
+      <data key="d12">saccade</data>
+      <data key="d13">21.431164224092026</data>
+      <data key="d14">27.997999999905005</data>
+      <data key="d15">724.3399999999999</data>
+      <data key="d16">366.86</data>
+      <data key="d17">745.66</data>
+      <data key="d18">369.04</data>
+    </edge>
+    <edge source="fix_94" target="fix_95">
+      <data key="d12">saccade</data>
+      <data key="d13">63.1252805934357</data>
+      <data key="d14">47.99400000006426</data>
+      <data key="d15">834.475</data>
+      <data key="d16">371.095</data>
+      <data key="d17">897.5699999999999</data>
+      <data key="d18">373.05</data>
+    </edge>
+    <edge source="fix_95" target="fix_95">
+      <data key="d12">saccade</data>
+      <data key="d13">12.9039238218458</data>
+      <data key="d14">131.94999999995343</data>
+      <data key="d15">886.0</data>
+      <data key="d16">376.02</data>
+      <data key="d17">897.115</data>
+      <data key="d18">369.465</data>
+    </edge>
+    <edge source="fix_96" target="fix_97">
+      <data key="d12">saccade</data>
+      <data key="d13">25.27890672082163</data>
+      <data key="d14">31.98100000002887</data>
+      <data key="d15">908.145</data>
+      <data key="d16">372.19</data>
+      <data key="d17">933.0</data>
+      <data key="d18">367.58</data>
+    </edge>
+    <edge source="fix_97" target="fix_103">
+      <data key="d12">saccade</data>
+      <data key="d13">57.83617985309893</data>
+      <data key="d14">20.001000000047497</data>
+      <data key="d15">945.87</data>
+      <data key="d16">372.72</data>
+      <data key="d17">1003.68</data>
+      <data key="d18">374.46</data>
+    </edge>
+    <edge source="fix_98" target="fix_103">
+      <data key="d12">saccade</data>
+      <data key="d13">25.89302850189602</data>
+      <data key="d14">28.00399999995716</data>
+      <data key="d15">986.74</data>
+      <data key="d16">363.59</data>
+      <data key="d17">1012.495</data>
+      <data key="d18">366.26</data>
+    </edge>
+    <edge source="fix_98" target="fix_99">
+      <data key="d12">saccade</data>
+      <data key="d13">33.749675924370024</data>
+      <data key="d14">40.00700000009965</data>
+      <data key="d15">985.405</data>
+      <data key="d16">366.32</data>
+      <data key="d17">1019.005</data>
+      <data key="d18">369.495</data>
+    </edge>
+    <edge source="fix_99" target="fix_101">
+      <data key="d12">saccade</data>
+      <data key="d13">40.27257379408478</data>
+      <data key="d14">52.00799999991432</data>
+      <data key="d15">1019.285</data>
+      <data key="d16">360.475</data>
+      <data key="d17">980.075</data>
+      <data key="d18">351.285</data>
+    </edge>
+    <edge source="fix_100" target="fix_101">
+      <data key="d12">saccade</data>
+      <data key="d13">6.5827141058988365</data>
+      <data key="d14">31.989999999990687</data>
+      <data key="d15">972.52</data>
+      <data key="d16">354.22</data>
+      <data key="d17">977.03</data>
+      <data key="d18">359.015</data>
+    </edge>
+    <edge source="fix_102" target="fix_104">
+      <data key="d12">saccade</data>
+      <data key="d13">36.01819158425362</data>
+      <data key="d14">32.00199999997858</data>
+      <data key="d15">1024.56</data>
+      <data key="d16">382.135</data>
+      <data key="d17">1058.83</data>
+      <data key="d18">371.05</data>
+    </edge>
+    <edge source="fix_103" target="fix_103">
+      <data key="d12">saccade</data>
+      <data key="d13">18.60413932435475</data>
+      <data key="d14">39.99600000004284</data>
+      <data key="d15">1011.795</data>
+      <data key="d16">397.4500000000001</data>
+      <data key="d17">1006.655</data>
+      <data key="d18">379.57</data>
+    </edge>
+    <edge source="fix_104" target="fix_105">
+      <data key="d12">saccade</data>
+      <data key="d13">27.854098890468656</data>
+      <data key="d14">23.976999999955297</data>
+      <data key="d15">1048.085</data>
+      <data key="d16">363.885</data>
+      <data key="d17">1075.3200000000002</data>
+      <data key="d18">369.725</data>
+    </edge>
+    <edge source="fix_105" target="fix_106">
+      <data key="d12">saccade</data>
+      <data key="d13">48.024921134760746</data>
+      <data key="d14">32.0240000000922</data>
+      <data key="d15">1087.965</data>
+      <data key="d16">377.47</data>
+      <data key="d17">1135.96</data>
+      <data key="d18">379.165</data>
+    </edge>
+    <edge source="fix_107" target="fix_107">
+      <data key="d12">saccade</data>
+      <data key="d13">15.096850664956628</data>
+      <data key="d14">15.988000000012107</data>
+      <data key="d15">1127.355</data>
+      <data key="d16">359.15</data>
+      <data key="d17">1124.925</data>
+      <data key="d18">374.05</data>
+    </edge>
+    <edge source="fix_107" target="fix_106">
+      <data key="d12">saccade</data>
+      <data key="d13">12.80273603570744</data>
+      <data key="d14">7.994000000064261</data>
+      <data key="d15">1125.945</data>
+      <data key="d16">370.485</data>
+      <data key="d17">1138.74</data>
+      <data key="d18">370.04</data>
+    </edge>
+    <edge source="fix_108" target="fix_109">
+      <data key="d12">saccade</data>
+      <data key="d13">20.572778737934204</data>
+      <data key="d14">23.99800000002142</data>
+      <data key="d15">1153.355</data>
+      <data key="d16">372.7</data>
+      <data key="d17">1173.915</data>
+      <data key="d18">371.975</data>
+    </edge>
+    <edge source="fix_109" target="fix_110">
+      <data key="d12">saccade</data>
+      <data key="d13">53.22500845467288</data>
+      <data key="d14">23.9660000000149</data>
+      <data key="d15">1198.255</data>
+      <data key="d16">366.105</data>
+      <data key="d17">1251.005</data>
+      <data key="d18">373.2</data>
+    </edge>
+    <edge source="fix_110" target="fix_111">
+      <data key="d12">saccade</data>
+      <data key="d13">67.62448835296263</data>
+      <data key="d14">84.00600000005215</data>
+      <data key="d15">1253.26</data>
+      <data key="d16">360.58</data>
+      <data key="d17">1320.6799999999998</data>
+      <data key="d18">355.325</data>
+    </edge>
+    <edge source="fix_111" target="fix_112">
+      <data key="d12">saccade</data>
+      <data key="d13">20.65244113900368</data>
+      <data key="d14">24.00400000007357</data>
+      <data key="d15">1316.745</data>
+      <data key="d16">362.195</data>
+      <data key="d17">1336.0300000000002</data>
+      <data key="d18">354.805</data>
+    </edge>
+    <edge source="fix_112" target="fix_113">
+      <data key="d12">saccade</data>
+      <data key="d13">19.748525261396047</data>
+      <data key="d14">36.021000000066124</data>
+      <data key="d15">1358.33</data>
+      <data key="d16">353.595</data>
+      <data key="d17">1377.765</data>
+      <data key="d18">357.1</data>
+    </edge>
+    <edge source="fix_113" target="fix_86">
+      <data key="d12">saccade</data>
+      <data key="d13">792.5826885095335</data>
+      <data key="d14">71.97499999997672</data>
+      <data key="d15">1405.42</data>
+      <data key="d16">361.71</data>
+      <data key="d17">614.29</data>
+      <data key="d18">409.675</data>
+    </edge>
+    <edge source="fix_115" target="fix_116">
+      <data key="d12">saccade</data>
+      <data key="d13">27.76992617923206</data>
+      <data key="d14">36.00199999997858</data>
+      <data key="d15">303.495</data>
+      <data key="d16">477.815</data>
+      <data key="d17">328.915</data>
+      <data key="d18">466.635</data>
+    </edge>
+    <edge source="fix_116" target="fix_117">
+      <data key="d12">saccade</data>
+      <data key="d13">45.42258579165214</data>
+      <data key="d14">24.00300000002608</data>
+      <data key="d15">313.51</data>
+      <data key="d16">474.23</data>
+      <data key="d17">358.78</data>
+      <data key="d18">470.51</data>
+    </edge>
+    <edge source="fix_117" target="fix_117">
+      <data key="d12">saccade</data>
+      <data key="d13">30.112177354020773</data>
+      <data key="d14">159.96100000001024</data>
+      <data key="d15">353.175</data>
+      <data key="d16">465.78</data>
+      <data key="d17">374.5</data>
+      <data key="d18">487.04</data>
+    </edge>
+    <edge source="fix_118" target="fix_119">
+      <data key="d12">saccade</data>
+      <data key="d13">14.567557276359006</data>
+      <data key="d14">36.02000000001863</data>
+      <data key="d15">413.315</data>
+      <data key="d16">475.425</data>
+      <data key="d17">424.84</data>
+      <data key="d18">466.515</data>
+    </edge>
+    <edge source="fix_119" target="fix_120">
+      <data key="d12">saccade</data>
+      <data key="d13">69.2301020149472</data>
+      <data key="d14">23.983999999938533</data>
+      <data key="d15">427.82</data>
+      <data key="d16">465.605</data>
+      <data key="d17">495.4</data>
+      <data key="d18">450.58</data>
+    </edge>
+    <edge source="fix_120" target="fix_120">
+      <data key="d12">saccade</data>
+      <data key="d13">31.86362542147387</data>
+      <data key="d14">211.93599999998696</data>
+      <data key="d15">504.295</data>
+      <data key="d16">463.9</data>
+      <data key="d17">507.52</data>
+      <data key="d18">432.2000000000001</data>
+    </edge>
+    <edge source="fix_121" target="fix_114">
+      <data key="d12">saccade</data>
+      <data key="d13">80.69919345941456</data>
+      <data key="d14">35.98999999999069</data>
+      <data key="d15">522.415</data>
+      <data key="d16">449.9</data>
+      <data key="d17">602.6800000000001</data>
+      <data key="d18">441.54</data>
+    </edge>
+    <edge source="fix_122" target="fix_123">
+      <data key="d12">saccade</data>
+      <data key="d13">58.547493968572205</data>
+      <data key="d14">28.00099999993108</data>
+      <data key="d15">613.985</data>
+      <data key="d16">453.185</data>
+      <data key="d17">672.24</data>
+      <data key="d18">447.34</data>
+    </edge>
+    <edge source="fix_124" target="fix_125">
+      <data key="d12">saccade</data>
+      <data key="d13">36.06394321202269</data>
+      <data key="d14">39.92399999999907</data>
+      <data key="d15">722.395</data>
+      <data key="d16">446.095</data>
+      <data key="d17">686.875</data>
+      <data key="d18">452.335</data>
+    </edge>
+    <edge source="fix_125" target="fix_124">
+      <data key="d12">saccade</data>
+      <data key="d13">28.85020970461038</data>
+      <data key="d14">24.0</data>
+      <data key="d15">686.575</data>
+      <data key="d16">448.04</data>
+      <data key="d17">715.425</data>
+      <data key="d18">448.15</data>
+    </edge>
+    <edge source="fix_125" target="fix_126">
+      <data key="d12">saccade</data>
+      <data key="d13">95.48445174477366</data>
+      <data key="d14">44.06099999998696</data>
+      <data key="d15">680.55</data>
+      <data key="d16">457.525</data>
+      <data key="d17">775.48</data>
+      <data key="d18">447.25</data>
+    </edge>
+    <edge source="fix_126" target="fix_127">
+      <data key="d12">saccade</data>
+      <data key="d13">79.56792208547354</data>
+      <data key="d14">23.99399999994785</data>
+      <data key="d15">787.755</data>
+      <data key="d16">455.64</data>
+      <data key="d17">864.8199999999999</data>
+      <data key="d18">435.84</data>
+    </edge>
+    <edge source="fix_127" target="fix_128">
+      <data key="d12">saccade</data>
+      <data key="d13">95.75944613979344</data>
+      <data key="d14">32.00399999995716</data>
+      <data key="d15">864.5</data>
+      <data key="d16">444.795</data>
+      <data key="d17">960.25</data>
+      <data key="d18">443.45</data>
+    </edge>
+    <edge source="fix_128" target="fix_129">
+      <data key="d12">saccade</data>
+      <data key="d13">35.65598477114323</data>
+      <data key="d14">28.01300000003539</data>
+      <data key="d15">963.345</data>
+      <data key="d16">454.195</data>
+      <data key="d17">927.69</data>
+      <data key="d18">454.46</data>
+    </edge>
+    <edge source="fix_129" target="fix_130">
+      <data key="d12">saccade</data>
+      <data key="d13">143.66498642675614</data>
+      <data key="d14">44.0010000000475</data>
+      <data key="d15">909.33</data>
+      <data key="d16">456.05</data>
+      <data key="d17">1052.865</data>
+      <data key="d18">462.16</data>
+    </edge>
+    <edge source="fix_130" target="fix_131">
+      <data key="d12">saccade</data>
+      <data key="d13">39.87284947178973</data>
+      <data key="d14">40.00600000005216</data>
+      <data key="d15">1064.27</data>
+      <data key="d16">463.015</data>
+      <data key="d17">1104.115</data>
+      <data key="d18">461.525</data>
+    </edge>
+    <edge source="fix_131" target="fix_132">
+      <data key="d12">saccade</data>
+      <data key="d13">26.870227483219946</data>
+      <data key="d14">23.98499999998603</data>
+      <data key="d15">1116.245</data>
+      <data key="d16">451.3200000000001</data>
+      <data key="d17">1089.38</data>
+      <data key="d18">450.79</data>
+    </edge>
+    <edge source="fix_132" target="fix_133">
+      <data key="d12">saccade</data>
+      <data key="d13">55.972127215249046</data>
+      <data key="d14">40.01600000006147</data>
+      <data key="d15">1094.58</data>
+      <data key="d16">466.925</data>
+      <data key="d17">1149.86</data>
+      <data key="d18">458.15</data>
+    </edge>
+    <edge source="fix_132" target="fix_132">
+      <data key="d12">saccade</data>
+      <data key="d13">14.287903975041075</data>
+      <data key="d14">24.001000000047497</data>
+      <data key="d15">1096.03</data>
+      <data key="d16">513.095</data>
+      <data key="d17">1082.34</data>
+      <data key="d18">517.185</data>
+    </edge>
+    <edge source="fix_133" target="fix_134">
+      <data key="d12">saccade</data>
+      <data key="d13">78.33894577411657</data>
+      <data key="d14">44.0010000000475</data>
+      <data key="d15">1162.9250000000002</data>
+      <data key="d16">453.31</data>
+      <data key="d17">1240.97</data>
+      <data key="d18">460.09</data>
+    </edge>
+    <edge source="fix_134" target="fix_136">
+      <data key="d12">saccade</data>
+      <data key="d13">23.334888043442604</data>
+      <data key="d14">35.995999999926426</data>
+      <data key="d15">1231.445</data>
+      <data key="d16">458.805</data>
+      <data key="d17">1254.675</data>
+      <data key="d18">456.595</data>
+    </edge>
+    <edge source="fix_135" target="fix_136">
+      <data key="d12">saccade</data>
+      <data key="d13">25.38631521115279</data>
+      <data key="d14">23.98899999994319</data>
+      <data key="d15">1286.7800000000002</data>
+      <data key="d16">451.455</data>
+      <data key="d17">1261.45</data>
+      <data key="d18">453.145</data>
+    </edge>
+    <edge source="fix_136" target="fix_135">
+      <data key="d12">saccade</data>
+      <data key="d13">25.1495407512743</data>
+      <data key="d14">32.00300000002608</data>
+      <data key="d15">1257.24</data>
+      <data key="d16">449.1</data>
+      <data key="d17">1282.09</data>
+      <data key="d18">445.23</data>
+    </edge>
+    <edge source="fix_137" target="fix_137">
+      <data key="d12">saccade</data>
+      <data key="d13">30.241772848164963</data>
+      <data key="d14">31.99900000006892</data>
+      <data key="d15">1298.4299999999998</data>
+      <data key="d16">442.205</data>
+      <data key="d17">1328.665</data>
+      <data key="d18">442.845</data>
+    </edge>
+    <edge source="fix_138" target="fix_139">
+      <data key="d12">saccade</data>
+      <data key="d13">415.1513723029229</data>
+      <data key="d14">55.97600000002421</data>
+      <data key="d15">1368.01</data>
+      <data key="d16">441.92</data>
+      <data key="d17">953.465</data>
+      <data key="d18">464.35</data>
+    </edge>
+    <edge source="fix_139" target="fix_152">
+      <data key="d12">saccade</data>
+      <data key="d13">488.97789441343866</data>
+      <data key="d14">72.01300000003539</data>
+      <data key="d15">943.135</data>
+      <data key="d16">473.48</data>
+      <data key="d17">458.61</data>
+      <data key="d18">539.3199999999999</data>
+    </edge>
+    <edge source="fix_140" target="fix_147">
+      <data key="d12">saccade</data>
+      <data key="d13">92.4375383705126</data>
+      <data key="d14">28.00099999993108</data>
+      <data key="d15">439.665</data>
+      <data key="d16">526.82</data>
+      <data key="d17">347.985</data>
+      <data key="d18">538.63</data>
+    </edge>
+    <edge source="fix_141" target="fix_146">
+      <data key="d12">saccade</data>
+      <data key="d13">26.118554707333963</data>
+      <data key="d14">31.99400000006426</data>
+      <data key="d15">335.39</data>
+      <data key="d16">554.52</data>
+      <data key="d17">309.84000000000003</data>
+      <data key="d18">549.1</data>
+    </edge>
+    <edge source="fix_142" target="fix_143">
+      <data key="d12">saccade</data>
+      <data key="d13">37.0491194227339</data>
+      <data key="d14">36.01400000008289</data>
+      <data key="d15">293.275</data>
+      <data key="d16">555.045</data>
+      <data key="d17">327.91</data>
+      <data key="d18">541.89</data>
+    </edge>
+    <edge source="fix_144" target="fix_149">
+      <data key="d12">saccade</data>
+      <data key="d13">28.950243954067087</data>
+      <data key="d14">35.99299999990035</data>
+      <data key="d15">340.16</data>
+      <data key="d16">561.18</data>
+      <data key="d17">365.065</data>
+      <data key="d18">546.4200000000001</data>
+    </edge>
+    <edge source="fix_145" target="fix_146">
+      <data key="d12">saccade</data>
+      <data key="d13">54.93130368924441</data>
+      <data key="d14">27.9320000000298</data>
+      <data key="d15">371.335</data>
+      <data key="d16">556.065</data>
+      <data key="d17">316.62</data>
+      <data key="d18">560.935</data>
+    </edge>
+    <edge source="fix_146" target="fix_146">
+      <data key="d12">saccade</data>
+      <data key="d13">5.131824724208701</data>
+      <data key="d14">8.000999999931082</data>
+      <data key="d15">307.595</data>
+      <data key="d16">556.225</data>
+      <data key="d17">309.12</data>
+      <data key="d18">561.125</data>
+    </edge>
+    <edge source="fix_146" target="fix_141">
+      <data key="d12">saccade</data>
+      <data key="d13">23.757947091447093</data>
+      <data key="d14">24.011999999987893</data>
+      <data key="d15">313.385</data>
+      <data key="d16">557.375</data>
+      <data key="d17">336.28</data>
+      <data key="d18">551.03</data>
+    </edge>
+    <edge source="fix_146" target="fix_149">
+      <data key="d12">saccade</data>
+      <data key="d13">42.36496341317904</data>
+      <data key="d14">36.02700000000186</data>
+      <data key="d15">312.245</data>
+      <data key="d16">548.6</data>
+      <data key="d17">354.515</data>
+      <data key="d18">545.765</data>
+    </edge>
+    <edge source="fix_147" target="fix_148">
+      <data key="d12">saccade</data>
+      <data key="d13">22.137807592442392</data>
+      <data key="d14">71.90599999995902</data>
+      <data key="d15">345.09000000000003</data>
+      <data key="d16">569.735</data>
+      <data key="d17">324.21500000000003</data>
+      <data key="d18">562.365</data>
+    </edge>
+    <edge source="fix_149" target="fix_150">
+      <data key="d12">saccade</data>
+      <data key="d13">48.43001264711791</data>
+      <data key="d14">27.998999999952503</data>
+      <data key="d15">360.07</data>
+      <data key="d16">566.65</data>
+      <data key="d17">408.5</data>
+      <data key="d18">566.615</data>
+    </edge>
+    <edge source="fix_150" target="fix_151">
+      <data key="d12">saccade</data>
+      <data key="d13">90.31160501286648</data>
+      <data key="d14">36.02500000002328</data>
+      <data key="d15">398.015</data>
+      <data key="d16">577.4449999999999</data>
+      <data key="d17">486.955</data>
+      <data key="d18">561.765</data>
+    </edge>
+    <edge source="fix_151" target="fix_152">
+      <data key="d12">saccade</data>
+      <data key="d13">21.49581587193192</data>
+      <data key="d14">24.00299999990966</data>
+      <data key="d15">489.05</data>
+      <data key="d16">572.245</data>
+      <data key="d17">468.31</data>
+      <data key="d18">566.595</data>
+    </edge>
+    <edge source="fix_152" target="fix_155">
+      <data key="d12">saccade</data>
+      <data key="d13">84.53764989636275</data>
+      <data key="d14">27.989000000059605</data>
+      <data key="d15">457.255</data>
+      <data key="d16">567.0450000000001</data>
+      <data key="d17">541.75</data>
+      <data key="d18">564.36</data>
+    </edge>
+    <edge source="fix_153" target="fix_160">
+      <data key="d12">saccade</data>
+      <data key="d13">47.72128770265965</data>
+      <data key="d14">23.97199999995064</data>
+      <data key="d15">526.0699999999999</data>
+      <data key="d16">571.94</data>
+      <data key="d17">572.9000000000001</data>
+      <data key="d18">562.76</data>
+    </edge>
+    <edge source="fix_154" target="fix_161">
+      <data key="d12">saccade</data>
+      <data key="d13">38.01842612470965</data>
+      <data key="d14">32.00099999993108</data>
+      <data key="d15">591.4549999999999</data>
+      <data key="d16">558.46</data>
+      <data key="d17">626.005</data>
+      <data key="d18">542.595</data>
+    </edge>
+    <edge source="fix_155" target="fix_160">
+      <data key="d12">saccade</data>
+      <data key="d13">35.38937199216745</data>
+      <data key="d14">23.989999999990687</data>
+      <data key="d15">542.8499999999999</data>
+      <data key="d16">571.975</data>
+      <data key="d17">577.895</data>
+      <data key="d18">567.05</data>
+    </edge>
+    <edge source="fix_155" target="fix_155">
+      <data key="d12">saccade</data>
+      <data key="d13">6.026194902258004</data>
+      <data key="d14">12.001000000047496</data>
+      <data key="d15">543.9449999999999</data>
+      <data key="d16">524.26</data>
+      <data key="d17">546.12</data>
+      <data key="d18">529.88</data>
+    </edge>
+    <edge source="fix_157" target="fix_156">
+      <data key="d12">saccade</data>
+      <data key="d13">48.35748752778621</data>
+      <data key="d14">155.96799999999348</data>
+      <data key="d15">585.925</data>
+      <data key="d16">548.56</data>
+      <data key="d17">538.675</data>
+      <data key="d18">538.27</data>
+    </edge>
+    <edge source="fix_159" target="fix_160">
+      <data key="d12">saccade</data>
+      <data key="d13">29.819306246121663</data>
+      <data key="d14">32.004000000073574</data>
+      <data key="d15">553.1500000000001</data>
+      <data key="d16">556.8199999999999</data>
+      <data key="d17">577.9749999999999</data>
+      <data key="d18">540.3</data>
+    </edge>
+    <edge source="fix_160" target="fix_155">
+      <data key="d12">saccade</data>
+      <data key="d13">24.640151176484224</data>
+      <data key="d14">131.98499999998603</data>
+      <data key="d15">567.8</data>
+      <data key="d16">573.1700000000001</data>
+      <data key="d17">543.355</data>
+      <data key="d18">576.2650000000001</data>
+    </edge>
+    <edge source="fix_161" target="fix_162">
+      <data key="d12">saccade</data>
+      <data key="d13">66.36650830803146</data>
+      <data key="d14">51.993999999947846</data>
+      <data key="d15">630.665</data>
+      <data key="d16">548.585</data>
+      <data key="d17">694.845</data>
+      <data key="d18">531.69</data>
+    </edge>
+    <edge source="fix_162" target="fix_164">
+      <data key="d12">saccade</data>
+      <data key="d13">47.11465403672201</data>
+      <data key="d14">35.995999999926426</data>
+      <data key="d15">721.05</data>
+      <data key="d16">547.495</data>
+      <data key="d17">767.73</data>
+      <data key="d18">541.11</data>
+    </edge>
+    <edge source="fix_163" target="fix_164">
+      <data key="d12">saccade</data>
+      <data key="d13">21.895397347387814</data>
+      <data key="d14">23.998999999952503</data>
+      <data key="d15">775.64</data>
+      <data key="d16">531.98</data>
+      <data key="d17">762.245</data>
+      <data key="d18">549.3</data>
+    </edge>
+    <edge source="fix_164" target="fix_163">
+      <data key="d12">saccade</data>
+      <data key="d13">37.31629436318673</data>
+      <data key="d14">24.001000000047497</data>
+      <data key="d15">749.8199999999999</data>
+      <data key="d16">556.4300000000001</data>
+      <data key="d17">787.06</data>
+      <data key="d18">554.045</data>
+    </edge>
+    <edge source="fix_165" target="fix_166">
+      <data key="d12">saccade</data>
+      <data key="d13">47.92244255043757</data>
+      <data key="d14">36.0010000000475</data>
+      <data key="d15">804.9100000000001</data>
+      <data key="d16">533.665</data>
+      <data key="d17">852.29</data>
+      <data key="d18">540.855</data>
+    </edge>
+    <edge source="fix_166" target="fix_127">
+      <data key="d12">saccade</data>
+      <data key="d13">25.262839309942866</data>
+      <data key="d14">31.980999999912456</data>
+      <data key="d15">857.315</data>
+      <data key="d16">525.115</data>
+      <data key="d17">878.1099999999999</data>
+      <data key="d18">510.77</data>
+    </edge>
+    <edge source="fix_167" target="fix_177">
+      <data key="d12">saccade</data>
+      <data key="d13">27.31519952334236</data>
+      <data key="d14">28.00699999998324</data>
+      <data key="d15">872.26</data>
+      <data key="d16">521.7750000000001</data>
+      <data key="d17">899.47</data>
+      <data key="d18">519.38</data>
+    </edge>
+    <edge source="fix_168" target="fix_173">
+      <data key="d12">saccade</data>
+      <data key="d13">60.22927963208585</data>
+      <data key="d14">31.99600000004284</data>
+      <data key="d15">908.59</data>
+      <data key="d16">525.78</data>
+      <data key="d17">968.795</data>
+      <data key="d18">527.49</data>
+    </edge>
+    <edge source="fix_169" target="fix_176">
+      <data key="d12">saccade</data>
+      <data key="d13">74.2792198397371</data>
+      <data key="d14">36.01000000000931</data>
+      <data key="d15">984.275</data>
+      <data key="d16">537.825</data>
+      <data key="d17">1057.075</data>
+      <data key="d18">523.075</data>
+    </edge>
+    <edge source="fix_170" target="fix_133">
+      <data key="d12">saccade</data>
+      <data key="d13">106.653279602645</data>
+      <data key="d14">40.01899999997113</data>
+      <data key="d15">1063.5</data>
+      <data key="d16">534.345</data>
+      <data key="d17">1168.8049999999998</data>
+      <data key="d18">517.4399999999999</data>
+    </edge>
+    <edge source="fix_171" target="fix_192">
+      <data key="d12">saccade</data>
+      <data key="d13">102.00600987196782</data>
+      <data key="d14">39.9989999999525</data>
+      <data key="d15">1181.47</data>
+      <data key="d16">561.75</data>
+      <data key="d17">1283.125</data>
+      <data key="d18">553.295</data>
+    </edge>
+    <edge source="fix_172" target="fix_169">
+      <data key="d12">saccade</data>
+      <data key="d13">172.33047590313203</data>
+      <data key="d14">35.98999999999069</data>
+      <data key="d15">1147.415</data>
+      <data key="d16">542.245</data>
+      <data key="d17">975.085</data>
+      <data key="d18">541.8399999999999</data>
+    </edge>
+    <edge source="fix_172" target="fix_171">
+      <data key="d12">saccade</data>
+      <data key="d13">15.567922950734284</data>
+      <data key="d14">16.01100000005681</data>
+      <data key="d15">1157.46</data>
+      <data key="d16">553.9300000000001</data>
+      <data key="d17">1171.435</data>
+      <data key="d18">547.0699999999999</data>
+    </edge>
+    <edge source="fix_173" target="fix_174">
+      <data key="d12">saccade</data>
+      <data key="d13">24.975125625309644</data>
+      <data key="d14">31.99399999994785</data>
+      <data key="d15">965.985</data>
+      <data key="d16">555.0799999999999</data>
+      <data key="d17">943.385</data>
+      <data key="d18">544.45</data>
+    </edge>
+    <edge source="fix_174" target="fix_169">
+      <data key="d12">saccade</data>
+      <data key="d13">62.24778409710654</data>
+      <data key="d14">72.03300000005402</data>
+      <data key="d15">932.45</data>
+      <data key="d16">568.51</data>
+      <data key="d17">994.665</data>
+      <data key="d18">570.53</data>
+    </edge>
+    <edge source="fix_175" target="fix_180">
+      <data key="d12">saccade</data>
+      <data key="d13">31.25795778677807</data>
+      <data key="d14">16.00199999997858</data>
+      <data key="d15">1005.475</data>
+      <data key="d16">579.185</data>
+      <data key="d17">1036.73</data>
+      <data key="d18">579.615</data>
+    </edge>
+    <edge source="fix_175" target="fix_170">
+      <data key="d12">saccade</data>
+      <data key="d13">59.82023507977888</data>
+      <data key="d14">43.94799999997485</data>
+      <data key="d15">1003.685</data>
+      <data key="d16">540.54</data>
+      <data key="d17">1063.49</data>
+      <data key="d18">541.89</data>
+    </edge>
+    <edge source="fix_176" target="fix_185">
+      <data key="d12">saccade</data>
+      <data key="d13">26.96732513617193</data>
+      <data key="d14">28.016000000061467</data>
+      <data key="d15">1056.5949999999998</data>
+      <data key="d16">566.4</data>
+      <data key="d17">1079.74</data>
+      <data key="d18">552.56</data>
+    </edge>
+    <edge source="fix_177" target="fix_169">
+      <data key="d12">saccade</data>
+      <data key="d13">80.12161818136227</data>
+      <data key="d14">24.002000000094995</data>
+      <data key="d15">897.98</data>
+      <data key="d16">547.25</data>
+      <data key="d17">977.59</data>
+      <data key="d18">538.21</data>
+    </edge>
+    <edge source="fix_179" target="fix_170">
+      <data key="d12">saccade</data>
+      <data key="d13">8.064683812772836</data>
+      <data key="d14">8.006999999983236</data>
+      <data key="d15">1069.235</data>
+      <data key="d16">531.5250000000001</data>
+      <data key="d17">1061.245</data>
+      <data key="d18">530.4300000000001</data>
+    </edge>
+    <edge source="fix_179" target="fix_182">
+      <data key="d12">saccade</data>
+      <data key="d13">15.768856965550626</data>
+      <data key="d14">32.008999999961816</data>
+      <data key="d15">1070.915</data>
+      <data key="d16">559.255</data>
+      <data key="d17">1055.34</data>
+      <data key="d18">556.79</data>
+    </edge>
+    <edge source="fix_180" target="fix_168">
+      <data key="d12">saccade</data>
+      <data key="d13">130.14708842306086</data>
+      <data key="d14">32.00300000002608</data>
+      <data key="d15">1047.15</data>
+      <data key="d16">582.0550000000001</data>
+      <data key="d17">918.365</data>
+      <data key="d18">563.275</data>
+    </edge>
+    <edge source="fix_180" target="fix_179">
+      <data key="d12">saccade</data>
+      <data key="d13">26.93785533408333</data>
+      <data key="d14">31.99399999994785</data>
+      <data key="d15">1038.95</data>
+      <data key="d16">564.86</data>
+      <data key="d17">1064.795</data>
+      <data key="d18">557.265</data>
+    </edge>
+    <edge source="fix_183" target="fix_171">
+      <data key="d12">saccade</data>
+      <data key="d13">86.31006386858945</data>
+      <data key="d14">23.98899999994319</data>
+      <data key="d15">1092.395</data>
+      <data key="d16">532.115</data>
+      <data key="d17">1178.705</data>
+      <data key="d18">532.22</data>
+    </edge>
+    <edge source="fix_184" target="fix_131">
+      <data key="d12">saccade</data>
+      <data key="d13">22.830828390577565</data>
+      <data key="d14">12.0</data>
+      <data key="d15">1110.355</data>
+      <data key="d16">539.61</data>
+      <data key="d17">1109.38</data>
+      <data key="d18">516.8</data>
+    </edge>
+    <edge source="fix_185" target="fix_182">
+      <data key="d12">saccade</data>
+      <data key="d13">24.863349030249186</data>
+      <data key="d14">160.07600000000093</data>
+      <data key="d15">1079.74</data>
+      <data key="d16">526.76</data>
+      <data key="d17">1055.9450000000002</data>
+      <data key="d18">533.97</data>
+    </edge>
+    <edge source="fix_186" target="fix_185">
+      <data key="d12">saccade</data>
+      <data key="d13">53.947655417079815</data>
+      <data key="d14">23.99800000002142</data>
+      <data key="d15">1028.15</data>
+      <data key="d16">538.335</data>
+      <data key="d17">1081.725</data>
+      <data key="d18">532.005</data>
+    </edge>
+    <edge source="fix_188" target="fix_171">
+      <data key="d12">saccade</data>
+      <data key="d13">13.595591197149194</data>
+      <data key="d14">219.9069999998901</data>
+      <data key="d15">1164.0</data>
+      <data key="d16">521.035</data>
+      <data key="d17">1174.01</data>
+      <data key="d18">530.235</data>
+    </edge>
+    <edge source="fix_190" target="fix_171">
+      <data key="d12">saccade</data>
+      <data key="d13">74.07914433226118</data>
+      <data key="d14">35.997999999905005</data>
+      <data key="d15">1105.815</data>
+      <data key="d16">568.355</data>
+      <data key="d17">1179.435</data>
+      <data key="d18">560.12</data>
+    </edge>
+    <edge source="fix_191" target="fix_184">
+      <data key="d12">saccade</data>
+      <data key="d13">75.076693121101</data>
+      <data key="d14">24.00700000009965</data>
+      <data key="d15">1196.9299999999998</data>
+      <data key="d16">559.83</data>
+      <data key="d17">1121.865</data>
+      <data key="d18">558.5050000000001</data>
+    </edge>
+    <edge source="fix_192" target="fix_193">
+      <data key="d12">saccade</data>
+      <data key="d13">39.167506941341</data>
+      <data key="d14">43.99699999997392</data>
+      <data key="d15">1290.06</data>
+      <data key="d16">550.285</data>
+      <data key="d17">1251.0</data>
+      <data key="d18">547.385</data>
+    </edge>
+    <edge source="fix_193" target="fix_192">
+      <data key="d12">saccade</data>
+      <data key="d13">67.73415478914607</data>
+      <data key="d14">32.0</data>
+      <data key="d15">1238.27</data>
+      <data key="d16">574.615</data>
+      <data key="d17">1304.635</data>
+      <data key="d18">561.065</data>
+    </edge>
+    <edge source="fix_194" target="fix_195">
+      <data key="d12">saccade</data>
+      <data key="d13">39.59195151795384</data>
+      <data key="d14">31.994999999995343</data>
+      <data key="d15">1314.66</data>
+      <data key="d16">551.085</data>
+      <data key="d17">1353.955</data>
+      <data key="d18">546.2449999999999</data>
+    </edge>
+    <edge source="fix_194" target="fix_228">
+      <data key="d12">saccade</data>
+      <data key="d13">43.66482480212174</data>
+      <data key="d14">39.99099999992177</data>
+      <data key="d15">1328.485</data>
+      <data key="d16">609.9300000000001</data>
+      <data key="d17">1371.655</data>
+      <data key="d18">616.485</data>
+    </edge>
+    <edge source="fix_195" target="fix_196">
+      <data key="d12">saccade</data>
+      <data key="d13">36.21220961222882</data>
+      <data key="d14">23.98699999996461</data>
+      <data key="d15">1372.025</data>
+      <data key="d16">552.785</data>
+      <data key="d17">1407.94</data>
+      <data key="d18">557.415</data>
+    </edge>
+    <edge source="fix_196" target="fix_197">
+      <data key="d12">saccade</data>
+      <data key="d13">824.782162543541</data>
+      <data key="d14">80.00799999991432</data>
+      <data key="d15">1409.395</data>
+      <data key="d16">552.51</data>
+      <data key="d17">592.14</data>
+      <data key="d18">663.685</data>
+    </edge>
+    <edge source="fix_197" target="fix_198">
+      <data key="d12">saccade</data>
+      <data key="d13">237.9370374699996</data>
+      <data key="d14">39.99499999999534</data>
+      <data key="d15">581.985</data>
+      <data key="d16">672.72</data>
+      <data key="d17">344.055</data>
+      <data key="d18">670.89</data>
+    </edge>
+    <edge source="fix_198" target="fix_199">
+      <data key="d12">saccade</data>
+      <data key="d13">16.509489695323754</data>
+      <data key="d14">31.9660000000149</data>
+      <data key="d15">299.995</data>
+      <data key="d16">656.0250000000001</data>
+      <data key="d17">285.05</data>
+      <data key="d18">649.01</data>
+    </edge>
+    <edge source="fix_199" target="fix_200">
+      <data key="d12">saccade</data>
+      <data key="d13">104.45977048605847</data>
+      <data key="d14">40.01200000010431</data>
+      <data key="d15">274.18499999999995</data>
+      <data key="d16">642.78</data>
+      <data key="d17">378.61</data>
+      <data key="d18">645.475</data>
+    </edge>
+    <edge source="fix_200" target="fix_201">
+      <data key="d12">saccade</data>
+      <data key="d13">52.02998198154602</data>
+      <data key="d14">31.99399999994785</data>
+      <data key="d15">419.695</data>
+      <data key="d16">682.005</data>
+      <data key="d17">471.72</data>
+      <data key="d18">681.2850000000001</data>
+    </edge>
+    <edge source="fix_200" target="fix_200">
+      <data key="d12">saccade</data>
+      <data key="d13">8.25306761150059</data>
+      <data key="d14">12.01699999999255</data>
+      <data key="d15">384.18</data>
+      <data key="d16">686.8599999999999</data>
+      <data key="d17">392.43</data>
+      <data key="d18">687.085</data>
+    </edge>
+    <edge source="fix_201" target="fix_202">
+      <data key="d12">saccade</data>
+      <data key="d13">62.42011534753833</data>
+      <data key="d14">36.00399999995716</data>
+      <data key="d15">481.33</data>
+      <data key="d16">657.77</data>
+      <data key="d17">543.6099999999999</data>
+      <data key="d18">653.5899999999999</data>
+    </edge>
+    <edge source="fix_201" target="fix_201">
+      <data key="d12">saccade</data>
+      <data key="d13">34.595503320518425</data>
+      <data key="d14">23.998999999836087</data>
+      <data key="d15">464.79</data>
+      <data key="d16">696.385</data>
+      <data key="d17">499.265</data>
+      <data key="d18">693.5</data>
+    </edge>
+    <edge source="fix_202" target="fix_203">
+      <data key="d12">saccade</data>
+      <data key="d13">61.97792691757289</data>
+      <data key="d14">23.99800000013784</data>
+      <data key="d15">559.675</data>
+      <data key="d16">663.105</data>
+      <data key="d17">621.62</data>
+      <data key="d18">661.085</data>
+    </edge>
+    <edge source="fix_204" target="fix_205">
+      <data key="d12">saccade</data>
+      <data key="d13">39.55867319564684</data>
+      <data key="d14">23.956000000005588</data>
+      <data key="d15">658.94</data>
+      <data key="d16">659.575</data>
+      <data key="d17">698.4849999999999</data>
+      <data key="d18">658.535</data>
+    </edge>
+    <edge source="fix_205" target="fix_206">
+      <data key="d12">saccade</data>
+      <data key="d13">59.23368741687457</data>
+      <data key="d14">24.027000000001863</data>
+      <data key="d15">705.395</data>
+      <data key="d16">657.0250000000001</data>
+      <data key="d17">646.185</data>
+      <data key="d18">658.7</data>
+    </edge>
+    <edge source="fix_206" target="fix_207">
+      <data key="d12">saccade</data>
+      <data key="d13">95.87845756477316</data>
+      <data key="d14">44.02599999983795</data>
+      <data key="d15">639.935</data>
+      <data key="d16">661.5050000000001</data>
+      <data key="d17">734.39</data>
+      <data key="d18">645.0450000000001</data>
+    </edge>
+    <edge source="fix_207" target="fix_208">
+      <data key="d12">saccade</data>
+      <data key="d13">58.5582432284303</data>
+      <data key="d14">24.006000000052158</data>
+      <data key="d15">745.995</data>
+      <data key="d16">646.8299999999999</data>
+      <data key="d17">803.83</data>
+      <data key="d18">637.655</data>
+    </edge>
+    <edge source="fix_208" target="fix_209">
+      <data key="d12">saccade</data>
+      <data key="d13">13.880075648208804</data>
+      <data key="d14">35.920999999856576</data>
+      <data key="d15">802.49</data>
+      <data key="d16">656.135</data>
+      <data key="d17">789.47</data>
+      <data key="d18">651.325</data>
+    </edge>
+    <edge source="fix_209" target="fix_210">
+      <data key="d12">saccade</data>
+      <data key="d13">59.92586503338936</data>
+      <data key="d14">24.00399999995716</data>
+      <data key="d15">784.045</data>
+      <data key="d16">649.965</data>
+      <data key="d17">724.625</data>
+      <data key="d18">642.1949999999999</data>
+    </edge>
+    <edge source="fix_210" target="fix_211">
+      <data key="d12">saccade</data>
+      <data key="d13">81.82391245840041</data>
+      <data key="d14">24.002000000094995</data>
+      <data key="d15">720.4449999999999</data>
+      <data key="d16">641.42</data>
+      <data key="d17">638.6500000000001</data>
+      <data key="d18">639.245</data>
+    </edge>
+    <edge source="fix_211" target="fix_212">
+      <data key="d12">saccade</data>
+      <data key="d13">28.39505766854511</data>
+      <data key="d14">23.99200000008568</data>
+      <data key="d15">636.825</data>
+      <data key="d16">643.5799999999999</data>
+      <data key="d17">610.745</data>
+      <data key="d18">654.81</data>
+    </edge>
+    <edge source="fix_212" target="fix_206">
+      <data key="d12">saccade</data>
+      <data key="d13">35.552081865904825</data>
+      <data key="d14">31.98799999989569</data>
+      <data key="d15">611.67</data>
+      <data key="d16">667.355</data>
+      <data key="d17">646.9449999999999</data>
+      <data key="d18">662.925</data>
+    </edge>
+    <edge source="fix_212" target="fix_213">
+      <data key="d12">saccade</data>
+      <data key="d13">73.56964353590412</data>
+      <data key="d14">23.97799999988638</data>
+      <data key="d15">601.37</data>
+      <data key="d16">661.71</data>
+      <data key="d17">674.885</data>
+      <data key="d18">658.875</data>
+    </edge>
+    <edge source="fix_213" target="fix_205">
+      <data key="d12">saccade</data>
+      <data key="d13">18.74477860632146</data>
+      <data key="d14">28.015000000130385</data>
+      <data key="d15">682.7249999999999</data>
+      <data key="d16">643.425</data>
+      <data key="d17">700.6600000000001</data>
+      <data key="d18">637.9749999999999</data>
+    </edge>
+    <edge source="fix_214" target="fix_208">
+      <data key="d12">saccade</data>
+      <data key="d13">98.99165873951208</data>
+      <data key="d14">24.00900000007823</data>
+      <data key="d15">711.875</data>
+      <data key="d16">642.19</data>
+      <data key="d17">810.7850000000001</data>
+      <data key="d18">638.1700000000001</data>
+    </edge>
+    <edge source="fix_215" target="fix_216">
+      <data key="d12">saccade</data>
+      <data key="d13">49.67000100664392</data>
+      <data key="d14">16.010999999940395</data>
+      <data key="d15">795.04</data>
+      <data key="d16">698.645</data>
+      <data key="d17">844.71</data>
+      <data key="d18">698.635</data>
+    </edge>
+    <edge source="fix_216" target="fix_217">
+      <data key="d12">saccade</data>
+      <data key="d13">62.79724357008035</data>
+      <data key="d14">27.986000000033528</data>
+      <data key="d15">839.835</data>
+      <data key="d16">643.405</data>
+      <data key="d17">901.965</data>
+      <data key="d18">634.2750000000001</data>
+    </edge>
+    <edge source="fix_217" target="fix_218">
+      <data key="d12">saccade</data>
+      <data key="d13">25.01756033269419</data>
+      <data key="d14">24.010000000009317</data>
+      <data key="d15">913.82</data>
+      <data key="d16">642.78</data>
+      <data key="d17">889.2850000000001</data>
+      <data key="d18">647.6700000000001</data>
+    </edge>
+    <edge source="fix_218" target="fix_219">
+      <data key="d12">saccade</data>
+      <data key="d13">85.91592547368626</data>
+      <data key="d14">31.98899999982677</data>
+      <data key="d15">874.6</data>
+      <data key="d16">650.15</data>
+      <data key="d17">960.285</data>
+      <data key="d18">643.855</data>
+    </edge>
+    <edge source="fix_219" target="fix_220">
+      <data key="d12">saccade</data>
+      <data key="d13">56.05834505227565</data>
+      <data key="d14">24.00300000002608</data>
+      <data key="d15">967.95</data>
+      <data key="d16">653.505</data>
+      <data key="d17">1023.595</data>
+      <data key="d18">646.71</data>
+    </edge>
+    <edge source="fix_220" target="fix_253">
+      <data key="d12">saccade</data>
+      <data key="d13">34.63779186091403</data>
+      <data key="d14">159.95999999996275</data>
+      <data key="d15">1015.555</data>
+      <data key="d16">679.655</data>
+      <data key="d17">1030.295</data>
+      <data key="d18">711.0</data>
+    </edge>
+    <edge source="fix_221" target="fix_222">
+      <data key="d12">saccade</data>
+      <data key="d13">82.6765149543689</data>
+      <data key="d14">52.00599999981932</data>
+      <data key="d15">1041.18</data>
+      <data key="d16">638.3</data>
+      <data key="d17">1120.895</data>
+      <data key="d18">616.37</data>
+    </edge>
+    <edge source="fix_222" target="fix_223">
+      <data key="d12">saccade</data>
+      <data key="d13">28.03886320805466</data>
+      <data key="d14">27.996999999973923</data>
+      <data key="d15">1126.745</data>
+      <data key="d16">653.11</data>
+      <data key="d17">1098.91</data>
+      <data key="d18">656.4849999999999</data>
+    </edge>
+    <edge source="fix_223" target="fix_224">
+      <data key="d12">saccade</data>
+      <data key="d13">51.8726156078522</data>
+      <data key="d14">35.99900000006892</data>
+      <data key="d15">1083.51</data>
+      <data key="d16">656.835</data>
+      <data key="d17">1134.495</data>
+      <data key="d18">647.28</data>
+    </edge>
+    <edge source="fix_224" target="fix_225">
+      <data key="d12">saccade</data>
+      <data key="d13">61.21343745453269</data>
+      <data key="d14">24.001999999862164</data>
+      <data key="d15">1134.16</data>
+      <data key="d16">641.9549999999999</data>
+      <data key="d17">1195.29</data>
+      <data key="d18">638.76</data>
+    </edge>
+    <edge source="fix_225" target="fix_226">
+      <data key="d12">saccade</data>
+      <data key="d13">57.000221490797664</data>
+      <data key="d14">40.0089999998454</data>
+      <data key="d15">1205.935</data>
+      <data key="d16">639.21</data>
+      <data key="d17">1262.39</data>
+      <data key="d18">631.345</data>
+    </edge>
+    <edge source="fix_226" target="fix_227">
+      <data key="d12">saccade</data>
+      <data key="d13">37.542217901983584</data>
+      <data key="d14">28.00399999995716</data>
+      <data key="d15">1281.9299999999998</data>
+      <data key="d16">622.905</data>
+      <data key="d17">1319.44</data>
+      <data key="d18">624.46</data>
+    </edge>
+    <edge source="fix_228" target="fix_229">
+      <data key="d12">saccade</data>
+      <data key="d13">26.423069938975825</data>
+      <data key="d14">35.9910000001546</data>
+      <data key="d15">1375.835</data>
+      <data key="d16">627.165</data>
+      <data key="d17">1350.14</data>
+      <data key="d18">621.005</data>
+    </edge>
+    <edge source="fix_229" target="fix_228">
+      <data key="d12">saccade</data>
+      <data key="d13">25.32106089799549</data>
+      <data key="d14">39.99500000011176</data>
+      <data key="d15">1340.27</data>
+      <data key="d16">632.76</data>
+      <data key="d17">1365.225</data>
+      <data key="d18">637.05</data>
+    </edge>
+    <edge source="fix_230" target="fix_234">
+      <data key="d12">saccade</data>
+      <data key="d13">1003.5239232325256</data>
+      <data key="d14">88.00800000014715</data>
+      <data key="d15">1389.785</data>
+      <data key="d16">641.8299999999999</data>
+      <data key="d17">388.445</data>
+      <data key="d18">708.0</data>
+    </edge>
+    <edge source="fix_233" target="fix_235">
+      <data key="d12">saccade</data>
+      <data key="d13">30.342353649643</data>
+      <data key="d14">40.01000000000931</data>
+      <data key="d15">359.58000000000004</data>
+      <data key="d16">708.035</data>
+      <data key="d17">329.66</data>
+      <data key="d18">713.0799999999999</data>
+    </edge>
+    <edge source="fix_233" target="fix_234">
+      <data key="d12">saccade</data>
+      <data key="d13">23.89004238171208</data>
+      <data key="d14">51.98999999999069</data>
+      <data key="d15">358.59000000000003</data>
+      <data key="d16">750.53</data>
+      <data key="d17">382.48</data>
+      <data key="d18">750.575</data>
+    </edge>
+    <edge source="fix_233" target="fix_236">
+      <data key="d12">saccade</data>
+      <data key="d13">49.32753414676236</data>
+      <data key="d14">39.93500000005588</data>
+      <data key="d15">352.685</data>
+      <data key="d16">779.5450000000001</data>
+      <data key="d17">364.405</data>
+      <data key="d18">731.63</data>
+    </edge>
+    <edge source="fix_235" target="fix_233">
+      <data key="d12">saccade</data>
+      <data key="d13">23.54464057912117</data>
+      <data key="d14">35.99900000006892</data>
+      <data key="d15">327.61</data>
+      <data key="d16">737.045</data>
+      <data key="d17">350.87</data>
+      <data key="d18">740.6949999999999</data>
+    </edge>
+    <edge source="fix_242" target="fix_243">
+      <data key="d12">saccade</data>
+      <data key="d13">18.16921847521237</data>
+      <data key="d14">11.987999999895692</data>
+      <data key="d15">582.875</data>
+      <data key="d16">788.035</data>
+      <data key="d17">592.935</data>
+      <data key="d18">772.905</data>
+    </edge>
+    <edge source="fix_243" target="fix_244">
+      <data key="d12">saccade</data>
+      <data key="d13">34.7769356039315</data>
+      <data key="d14">16.006000000052154</data>
+      <data key="d15">584.79</data>
+      <data key="d16">718.79</data>
+      <data key="d17">550.255</data>
+      <data key="d18">722.885</data>
+    </edge>
+    <edge source="fix_244" target="fix_245">
+      <data key="d12">saccade</data>
+      <data key="d13">61.280830607947976</data>
+      <data key="d14">36.001999999862164</data>
+      <data key="d15">558.4849999999999</data>
+      <data key="d16">717.51</data>
+      <data key="d17">619.375</data>
+      <data key="d18">710.5999999999999</data>
+    </edge>
+    <edge source="fix_245" target="fix_242">
+      <data key="d12">saccade</data>
+      <data key="d13">49.80460320090911</data>
+      <data key="d14">32.00099999993108</data>
+      <data key="d15">626.1500000000001</data>
+      <data key="d16">721.595</data>
+      <data key="d17">576.59</data>
+      <data key="d18">716.665</data>
+    </edge>
+    <edge source="fix_246" target="fix_247">
+      <data key="d12">saccade</data>
+      <data key="d13">125.8635547924816</data>
+      <data key="d14">36.00500000012107</data>
+      <data key="d15">570.52</data>
+      <data key="d16">718.605</data>
+      <data key="d17">696.2</data>
+      <data key="d18">711.81</data>
+    </edge>
+    <edge source="fix_247" target="fix_248">
+      <data key="d12">saccade</data>
+      <data key="d13">85.34380469606445</data>
+      <data key="d14">32.00699999998324</data>
+      <data key="d15">702.0699999999999</data>
+      <data key="d16">708.575</data>
+      <data key="d17">787.3599999999999</data>
+      <data key="d18">705.5450000000001</data>
+    </edge>
+    <edge source="fix_249" target="fix_250">
+      <data key="d12">saccade</data>
+      <data key="d13">46.6749638457278</data>
+      <data key="d14">24.001999999862164</data>
+      <data key="d15">829.815</data>
+      <data key="d16">709.905</data>
+      <data key="d17">876.47</data>
+      <data key="d18">711.27</data>
+    </edge>
+    <edge source="fix_250" target="fix_251">
+      <data key="d12">saccade</data>
+      <data key="d13">28.58862098807838</data>
+      <data key="d14">23.986000000033528</data>
+      <data key="d15">887.2950000000001</data>
+      <data key="d16">710.375</data>
+      <data key="d17">915.88</data>
+      <data key="d18">709.92</data>
+    </edge>
+    <edge source="fix_251" target="fix_252">
+      <data key="d12">saccade</data>
+      <data key="d13">26.655004220596147</data>
+      <data key="d14">23.986000000033528</data>
+      <data key="d15">959.71</data>
+      <data key="d16">720.63</data>
+      <data key="d17">986.365</data>
+      <data key="d18">720.615</data>
+    </edge>
+    <edge source="fix_252" target="fix_253">
+      <data key="d12">saccade</data>
+      <data key="d13">28.438020324910145</data>
+      <data key="d14">24.00799999991432</data>
+      <data key="d15">994.82</data>
+      <data key="d16">715.7049999999999</data>
+      <data key="d17">1022.13</data>
+      <data key="d18">707.775</data>
+    </edge>
+    <edge source="fix_253" target="fix_257">
+      <data key="d12">saccade</data>
+      <data key="d13">33.36958570315186</data>
+      <data key="d14">23.998999999836087</data>
+      <data key="d15">1029.585</data>
+      <data key="d16">720.1600000000001</data>
+      <data key="d17">1062.77</data>
+      <data key="d18">716.655</data>
+    </edge>
+    <edge source="fix_254" target="fix_253">
+      <data key="d12">saccade</data>
+      <data key="d13">30.197994966553733</data>
+      <data key="d14">35.98999999999069</data>
+      <data key="d15">1066.745</data>
+      <data key="d16">731.6400000000001</data>
+      <data key="d17">1036.5749999999998</data>
+      <data key="d18">730.34</data>
+    </edge>
+    <edge source="fix_255" target="fix_256">
+      <data key="d12">saccade</data>
+      <data key="d13">26.754173506202743</data>
+      <data key="d14">31.945000000065196</data>
+      <data key="d15">1042.385</data>
+      <data key="d16">723.23</data>
+      <data key="d17">1016.155</data>
+      <data key="d18">728.5</data>
+    </edge>
+    <edge source="fix_256" target="fix_254">
+      <data key="d12">saccade</data>
+      <data key="d13">59.20185850123297</data>
+      <data key="d14">24.00300000002608</data>
+      <data key="d15">1014.495</data>
+      <data key="d16">717.35</data>
+      <data key="d17">1073.65</data>
+      <data key="d18">714.995</data>
+    </edge>
+    <edge source="fix_257" target="fix_223">
+      <data key="d12">saccade</data>
+      <data key="d13">27.605445567858364</data>
+      <data key="d14">31.96700000017881</data>
+      <data key="d15">1064.615</data>
+      <data key="d16">719.395</data>
+      <data key="d17">1087.39</data>
+      <data key="d18">703.7950000000001</data>
+    </edge>
+    <edge source="fix_258" target="fix_261">
+      <data key="d12">saccade</data>
+      <data key="d13">47.18800271255397</data>
+      <data key="d14">32.00300000002608</data>
+      <data key="d15">1106.475</data>
+      <data key="d16">713.87</data>
+      <data key="d17">1152.215</data>
+      <data key="d18">702.27</data>
+    </edge>
+    <edge source="fix_259" target="fix_260">
+      <data key="d12">saccade</data>
+      <data key="d13">56.56354059816268</data>
+      <data key="d14">27.976999999955297</data>
+      <data key="d15">1170.785</data>
+      <data key="d16">730.2149999999999</data>
+      <data key="d17">1225.515</data>
+      <data key="d18">715.9300000000001</data>
+    </edge>
+    <edge source="fix_259" target="fix_264">
+      <data key="d12">saccade</data>
+      <data key="d13">34.346233054004486</data>
+      <data key="d14">19.986000000033528</data>
+      <data key="d15">1164.17</data>
+      <data key="d16">711.535</data>
+      <data key="d17">1198.455</data>
+      <data key="d18">709.4849999999999</data>
+    </edge>
+    <edge source="fix_262" target="fix_263">
+      <data key="d12">saccade</data>
+      <data key="d13">54.9889054719222</data>
+      <data key="d14">48.0319999998901</data>
+      <data key="d15">1216.885</data>
+      <data key="d16">728.865</data>
+      <data key="d17">1161.97</data>
+      <data key="d18">726.015</data>
+    </edge>
+    <edge source="fix_262" target="fix_259">
+      <data key="d12">saccade</data>
+      <data key="d13">50.57015745476789</data>
+      <data key="d14">28.016000000061467</data>
+      <data key="d15">1216.47</data>
+      <data key="d16">715.48</data>
+      <data key="d17">1166.41</data>
+      <data key="d18">708.315</data>
+    </edge>
+    <edge source="fix_262" target="fix_265">
+      <data key="d12">saccade</data>
+      <data key="d13">43.94228288334591</data>
+      <data key="d14">24.0</data>
+      <data key="d15">1220.705</data>
+      <data key="d16">724.4549999999999</data>
+      <data key="d17">1264.64</data>
+      <data key="d18">723.655</data>
+    </edge>
+    <edge source="fix_263" target="fix_264">
+      <data key="d12">saccade</data>
+      <data key="d13">47.16061598410284</data>
+      <data key="d14">28.00300000002608</data>
+      <data key="d15">1160.5549999999998</data>
+      <data key="d16">727.99</data>
+      <data key="d17">1207.365</data>
+      <data key="d18">733.73</data>
+    </edge>
+    <edge source="fix_265" target="fix_267">
+      <data key="d12">saccade</data>
+      <data key="d13">56.86119173038837</data>
+      <data key="d14">271.85599999991246</data>
+      <data key="d15">1273.185</data>
+      <data key="d16">714.845</data>
+      <data key="d17">1329.5749999999998</data>
+      <data key="d18">722.1500000000001</data>
+    </edge>
+    <edge source="fix_266" target="fix_267">
+      <data key="d12">saccade</data>
+      <data key="d13">27.942389393178328</data>
+      <data key="d14">32.00499999988824</data>
+      <data key="d15">1299.1</data>
+      <data key="d16">709.44</data>
+      <data key="d17">1327.01</data>
+      <data key="d18">710.7850000000001</data>
+    </edge>
+    <edge source="fix_266" target="fix_269">
+      <data key="d12">saccade</data>
+      <data key="d13">37.65779368205197</data>
+      <data key="d14">15.99600000004284</data>
+      <data key="d15">1307.17</data>
+      <data key="d16">712.21</data>
+      <data key="d17">1343.75</data>
+      <data key="d18">721.155</data>
+    </edge>
+    <edge source="fix_267" target="fix_267">
+      <data key="d12">saccade</data>
+      <data key="d13">26.24880949681333</data>
+      <data key="d14">263.8540000000503</data>
+      <data key="d15">1331.0549999999998</data>
+      <data key="d16">722.615</data>
+      <data key="d17">1320.335</data>
+      <data key="d18">746.575</data>
+    </edge>
+    <data key="d0">Subject_1421_T4_Meaningful_Text</data>
+    <data key="d1" />
+    <data key="d2">Meaningful_Text</data>
+    <data key="d3">Subject_1421_T4_Meaningful_Text_fixations.csv</data>
+    <data key="d4">271</data>
+    <data key="d5">270</data>
+  </graph>
+</graphml>

@@ -1,0 +1,54 @@
+Лучшая модель: LogisticRegression
+Лучшие параметры: {'classifier__C': 0.1, 'classifier__penalty': 'l2', 'classifier__solver': 'liblinear'}
+
+Метрики лучшей модели:
+accuracy: 0.8810
+precision: 0.8333
+recall: 0.8824
+f1: 0.8571
+roc_auc: 0.9624
+avg_precision: 0.9362
+
+Сравнение всех моделей:
+
+RandomForest:
+  accuracy: 0.8571
+  precision: 0.8235
+  recall: 0.8235
+  f1: 0.8235
+  roc_auc: 0.9318
+
+XGBoost:
+  accuracy: 0.7143
+  precision: 0.6667
+  recall: 0.5882
+  f1: 0.6250
+  roc_auc: 0.8612
+
+LogisticRegression:
+  accuracy: 0.8810
+  precision: 0.8333
+  recall: 0.8824
+  f1: 0.8571
+  roc_auc: 0.9624
+
+DecisionTree:
+  accuracy: 0.7143
+  precision: 0.6667
+  recall: 0.5882
+  f1: 0.6250
+  roc_auc: 0.6941
+
+KNN:
+  accuracy: 0.8333
+  precision: 0.7778
+  recall: 0.8235
+  f1: 0.8000
+  roc_auc: 0.8824
+
+MLP:
+  accuracy: 0.8333
+  precision: 0.7778
+  recall: 0.8235
+  f1: 0.8000
+  roc_auc: 0.8941
